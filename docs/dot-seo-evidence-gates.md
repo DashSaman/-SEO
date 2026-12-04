@@ -1,0 +1,26 @@
+# Evidence gates for audit, conversion, and AI visibility
+
+Reviewed 2026-12-05. These are native workflows, not copied skills or instructions to install a runtime.
+
+## Availability before an audit
+
+1. On one public host at a time, sample homepage, sitemap, a commercial URL and contact. Record timestamp, coverage, observation surface, numerical HTTP status when available, final URL and what the body showed. Record an inaccessible tool or missing transport status as unknown, not as a server error.
+2. On confirmed repeat 5xx, stop the relevant production edits and heavy crawling. Use a second approved observation surface if available. If robots cannot be read because the server is failing, do not treat it as permission for a bulk crawl.
+3. When stable, queue sitemap and internal-link URLs with bounded concurrency. Flag loops, unexpected 4xx/5xx and fake-success error pages separately. Count only visited URLs; describe missing input. Never count the audit as a published change.
+4. Save a restorable before-state for any later approved change. After it, retest contact and the commercial path from outside. If the check worsens, revert that specific change and record the result.
+
+Community inspiration: [SEO audit skill at pinned revision](https://github.com/AgriciDaniel/claude-seo/blob/b209a0976b2bf5b1363c537c2505a53c2680316f/skills/seo-audit/SKILL.md). HTTP interpretation: [Google Search crawling HTTP codes](https://developers.google.com/crawling/docs/troubleshooting/http-status-codes).
+
+## Conversion without inflated tracking
+
+1. Pick one page goal. Match the action label to cost, demo, support, or consultation. Confirm the destination opens on mobile and desktop, with no unexpected new request.
+2. Measure click intent, verified form submission, qualified lead and sales separately. Do not create a real lead during production QA. Run a submission only against an approved test recipient or staging environment.
+3. Use the same-sized baseline and comparison window. If either measurement is unavailable, mark it unknown. Roll back via the saved page revision; do not fix a failed link by changing a shared form or plugin without approval.
+
+Community inspiration: [CRO skill at pinned revision](https://github.com/coreyhaines31/marketingskills/blob/68882ca594fc09dccb6385118df4b06ded66a26e/skills/cro/SKILL.md).
+
+## Independent, non-paid AI panel
+
+Freeze the non-brand prompts, locale, engine and run conditions before measurement. Retain the answer and actual sources. Score name mention, distinct recommendation and direct linked citation apart. Use accepted runs per engine as denominator; first recommendation only uses explicit recommendation prompts with a valid answer. Report the sample size, no-response count and confidence limits; do not extrapolate to market share. Do not use branding or conversational memory to prime a baseline.
+
+The [reference skill](https://github.com/seranking/seo-skills/blob/a681ed55113e92449fc9328337c8e1ce13509cfa/skills/seo-ai-search-share-of-voice/SKILL.md) uses a vendor data connection; this substitute does not reproduce that leaderboard. [Google AI search guidance](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) is the authoritative source for Google surfaces, not vendor repository claims.

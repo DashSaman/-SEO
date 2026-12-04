@@ -1,0 +1,12 @@
+# Portable SEO lessons — 2026-12-05
+
+Evidence labels: MEASURED for controlled or direct observation; PENDING for unverified downstream impact. This public record omits site credentials, account/session details, customer data, private artifacts and environment identifiers. Brand-specific evidence and private intake examples stay in the individual projects.
+
+| ID | Before and hypothesis | Test and immediate result | Downstream, rollback, confidence |
+| --- | --- | --- | --- |
+| PORT-01 | A fetch tool can fail without yielding a valid target HTTP code. Separating tool failure from a numerical response avoids false outage claims. | MEASURED: a direct browsing check previously showed a numerical gateway error; later public fetch attempts returned only inaccessible. The latter cannot confirm continuing failure or recovery. | PENDING cause/recovery; no production action to revert. High confidence about the evidence distinction. |
+| PORT-02 | A purchase-scoping helper can produce a useful request without inventing a price. | MEASURED: seven synthetic fixture checks on integer validation, over-allocation, and invalid fallback. All passed. | PENDING live deployment and conversions. If deployed after acceptance, revert the isolated page insertion. High confidence in fixture scope only. |
+| PORT-03 | Effective staff downtime and margin lost should be distinct from gross revenue. | MEASURED: four arithmetic fixtures and explicit over-recovery check; the arithmetic component was independently compared to hand calculations. A separate routing design was checked against seven desk scenarios. | PENDING live behavior, ranking, and sales. If deployed, revert the additive block. High on arithmetic, no claim about market costs. |
+| PORT-04 | A brandless fixed prompt panel can support comparisons without claiming market coverage. | MEASURED: two separate pilot sets, 15 unique prompts each, checked for duplicate wording and target-brand leakage. No production model result recorded. | PENDING visibility and effect; revise the prompt version rather than overwriting old observations. High on input QA. |
+
+For a new website: on day one check access, conversion and index evidence first. Collect real customer questions before scaling prompts, and treat useful offline artifacts and verified site publications as distinct counters. Next action after restored public access: a bounded URL census and live QA of candidate commercial improvements.

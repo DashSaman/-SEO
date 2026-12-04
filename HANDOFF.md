@@ -1,3 +1,7 @@
+## CURRENT — 2026-12-05 read-only tooling intake and portable evidence gates
+
+See [tooling intake](docs/github-seo-tooling-intake-2026-12-05.md), [native evidence gates](docs/dot-seo-evidence-gates.md), and [portable lessons](docs/portable-seo-lessons-2026-12-05.md). Existing source ledger, baseline percentage, and production/security gates are unchanged. No live publication, ranking, lead, or recovery claim. Next: verify URL availability, preserve project-private evidence, and test the commercial paths after site access is stable.
+
 ## CURRENT —2026-11-04 both Lab tools live; source/recording evidence separate
 
 The prior manual-model staging checkpoint is followed by actual qualified TehNet PR81/83 publication and immutable PR84 receipts: independent triage live257, routing live213 and post-routing triage regression257, zero submissions. Three new measured rows distinguish live delivery and the later redacted caption-text pass from staging, actual audiovisual approval, new recordings and customer/SEO outcomes. Existing intake/media references and the same dashboard destinations were updated; do not replay accepted publishers.
