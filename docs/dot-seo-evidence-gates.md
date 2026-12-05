@@ -24,3 +24,14 @@ Community inspiration: [CRO skill at pinned revision](https://github.com/coreyha
 Freeze the non-brand prompts, locale, engine and run conditions before measurement. Retain the answer and actual sources. Score name mention, distinct recommendation and direct linked citation apart. Use accepted runs per engine as denominator; first recommendation only uses explicit recommendation prompts with a valid answer. Report the sample size, no-response count and confidence limits; do not extrapolate to market share. Do not use branding or conversational memory to prime a baseline.
 
 The [reference skill](https://github.com/seranking/seo-skills/blob/a681ed55113e92449fc9328337c8e1ce13509cfa/skills/seo-ai-search-share-of-voice/SKILL.md) uses a vendor data connection; this substitute does not reproduce that leaderboard. [Google AI search guidance](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) is the authoritative source for Google surfaces, not vendor repository claims.
+
+## Saved edit versus public output
+
+An editor can correctly show a published revision while readers still receive the preceding body. This was observed after two small copy changes on separate pages. It supports a delivery mismatch, not a diagnosis of a cache, template, or index issue.
+
+- Record a unique, non-sensitive text marker, the exact previous text, the intended public route, and the conversion destination. Confirm the editor saved the marker, then independently read the public response without relying on the editor preview. Check the marker in the expected content section, not elsewhere in shared site text.
+- Record editor state and public state separately. The public marker plus a working conversion route confirms public delivery; the mobile check is separate. If the editor has the marker but the public body is old, record “saved, public display unconfirmed.” Do not reapply the same edit or count it as shipped. If the public response is an error document, record availability as blocked instead.
+- Compare public, preview, and editable versions using approved read-only surfaces. Treat caching and a different renderer as hypotheses until evidence distinguishes them. Do not clear shared caches, change template or plugin settings, or alter the origin without separate authorization and an assessed rollback.
+- A manual rollback should restore only the original section after checking that no unrelated changes would be lost. If readers still see the old text, that is not proof the editor rollback has already happened.
+
+The state distinction was exercised against six synthetic cases: public match with and without a mobile check, saved revision with old public body, old public body with no editor proof, error document, and unavailable public response. Synthetic results do not prove a specific site's cache behavior.
