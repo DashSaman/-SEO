@@ -39,3 +39,12 @@ The state distinction was exercised against six synthetic cases: public match wi
 ### Confirmed builder case
 
 One builder-managed page served an older HTML widget even though the normal content editor stored the revised text. The builder preview reproduced the old text and identified a single responsible widget. After retaining the original text, a one-sentence edit in that widget made the marker appear in the responsive preview and at the real public URL, with the conversion link unchanged. No cache purge or global change was needed. This is evidence for that page only; do not assume the same cause on other URLs. Before publishing, verify that replacing the inserted sentence with the original gives back the full widget content, allowing for line-ending normalization only.
+
+## Contextual form links: verify four separate outcomes
+
+Reviewed 2026-12-06. Repeated public checks distinguished arrival at the intended route from proof that the form selected the intended service.
+
+1. Before editing, locate the specific service URL in the public service index and keep the original link and wording for rollback. Do not invent a query parameter or use the preview URL as the destination.
+2. In a responsive editor preview, verify the label is visible and the text fits. If a builder renders a non-interactive preview control, record presentation only; check the actual href on the published page.
+3. After publishing, open the exact live link. Record separately: final URL and retained query/fragment; visible form or target section; visible selected service or another explicit field-level signal. A retained parameter or a visible form alone is not proof of preselection. If selected state is not exposed, record it as unverified. Do not alter the shared form to close an evidence gap.
+4. Production QA ends before submission. Never claim a received lead, sent email, or counted conversion from these checks. If the link or destination is wrong, restore the original link instead of guessing at a replacement.
