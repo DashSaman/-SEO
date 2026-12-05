@@ -35,3 +35,7 @@ An editor can correctly show a published revision while readers still receive th
 - A manual rollback should restore only the original section after checking that no unrelated changes would be lost. If readers still see the old text, that is not proof the editor rollback has already happened.
 
 The state distinction was exercised against six synthetic cases: public match with and without a mobile check, saved revision with old public body, old public body with no editor proof, error document, and unavailable public response. Synthetic results do not prove a specific site's cache behavior.
+
+### Confirmed builder case
+
+One builder-managed page served an older HTML widget even though the normal content editor stored the revised text. The builder preview reproduced the old text and identified a single responsible widget. After retaining the original text, a one-sentence edit in that widget made the marker appear in the responsive preview and at the real public URL, with the conversion link unchanged. No cache purge or global change was needed. This is evidence for that page only; do not assume the same cause on other URLs. Before publishing, verify that replacing the inserted sentence with the original gives back the full widget content, allowing for line-ending normalization only.
