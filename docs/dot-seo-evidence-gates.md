@@ -48,3 +48,11 @@ Reviewed 2026-12-06. Repeated public checks distinguished arrival at the intende
 2. In a responsive editor preview, verify the label is visible and the text fits. If a builder renders a non-interactive preview control, record presentation only; check the actual href on the published page.
 3. After publishing, open the exact live link. Record separately: final URL and retained query/fragment; visible form or target section; visible selected service or another explicit field-level signal. A retained parameter or a visible form alone is not proof of preselection. If selected state is not exposed, record it as unverified. Do not alter the shared form to close an evidence gap.
 4. Production QA ends before submission. Never claim a received lead, sent email, or counted conversion from these checks. If the link or destination is wrong, restore the original link instead of guessing at a replacement.
+
+## RTL clipping inside a narrow viewport
+
+Reviewed 2026-12-06. An RTL text block or CTA can extend past the usable width even when the page has no horizontal scrollbar. This matters when overflow is hidden or a wrapper is sized in viewport units.
+
+1. Save the original widget or block and record its visible links. At the actual mobile preview width, compare the bounds of the rendered text lines and CTA boxes with the document element's client width. Do not rely on element width, scroll width or the mobile-mode label alone.
+2. If the measured edge is outside the visible area, scope any spacing correction to the affected existing section and to a mobile media query. Do not change global styles to fix one page. Retest the original destinations and the updated text. Keep the edit unpublished if any relevant control still clips.
+3. After publishing, reload the public URL and confirm the exact text, retained links and any scoped style. One case measured a link edge at 479 CSS px in a 464 CSS px preview; local padding brought the edge to 463 CSS px. This is a preview result, not a physical-device test or a ranking claim. To roll back, restore the original block and remove only its scoped style.
