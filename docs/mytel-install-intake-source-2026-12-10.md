@@ -1,0 +1,7 @@
+# MYTEL-P1-INSTALL-SOURCE-01 — Incorrect source label in VoIP installation intake
+
+2026-12-10 Tehran. Implementation unassigned; Dot validates independently. Production unchanged. Open MYTEL issue search for "mytel-source" returned no visible matches; confirm work ownership before editing.
+
+On /services/ both «درخواست برآورد نصب ویپ» and «استعلام اجرای مرکز تلفن» send visitors to /contact/?mytel-request=install&mytel-source=callcenter#wpcf7-f9-p21-o1. The form correctly selects «راه‌اندازی VoIP», but its description ends with «مسیر ورود: راه‌اندازی مرکز تماس» although the customer came from the services page. The separate «مشاوره مرکز تماس» link is a distinct, valid intent. Another existing link to /pricing/#installation-estimate-example reached one unique heading as expected. No form sent.
+
+Acceptance: after verifying the registered source mappings and owner, keep the installation category, initial description and form anchor for both buttons while reflecting the true services-page origin. Preserve legitimate call-center source routes and unrelated tracking. Do not invent an unverified query parameter. Rollback: restore each original href and any isolated added mapping only after checking its callers. No code change or metric claimed.
