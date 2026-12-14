@@ -8,7 +8,7 @@
 export function checkFaq(blocks, visible) {
   const clean = s => {
     if (typeof s !== 'string' || !s.trim()) throw Error('Empty question or answer');
-    if (/u0[56][0-9a-f]{2}/i.test(s)) throw Error('Broken Persian escape sequence');
+    if (/u(?:0[56][0-9a-f]{2}|200[cd])/i.test(s)) throw Error('Broken Persian escape sequence');
     return s.normalize('NFC').replace(/\s+/gu, ' ').trim();
   };
   if (!Array.isArray(blocks) || !Array.isArray(visible) || !visible.length) throw Error('Missing input');
