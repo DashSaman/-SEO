@@ -34,3 +34,35 @@ export function checkFaq(blocks, visible) {
   }
   return {matched:items.length, faqBlocks:1};
 }
+
+/**
+ * Localize which captured layer first exposes FAQPage, without guessing the plugin.
+ * Each provided value is an array of parsed JSON-LD script blocks from the same
+ * page/version. Omit a layer if unavailable; [] means captured and none detected.
+ * Capture/JSON parsing errors must be handled by the caller, not converted to [].
+ */
+export function locateFaqLayer({editable, head, body} = {}) {
+  const count = blocks => {
+    if (blocks === undefined) return null;
+    if (!Array.isArray(blocks)) throw Error('Layer must contain parsed script blocks');
+    let n = 0;
+    function visit(node) {
+      if (!node || typeof node !== 'object') return;
+      if (Array.isArray(node)) return node.forEach(visit);
+      if ([node['@type']].flat().includes('FAQPage')) ++n;
+      Object.values(node).forEach(visit);
+    }
+    visit(blocks);
+    return n;
+  };
+  const counts = { editable:count(editable), head:count(head), body:count(body) };
+  const {editable: e, head: h, body: b} = counts;
+  let classification;
+  if (h === null || b === null) classification = 'incomplete-render';
+  else if (h+b > 1) classification = 'duplicate-rendered-faq';
+  else if (h+b === 0) classification = 'no-rendered-faq';
+  else if (e === null) classification = 'editable-source-unavailable';
+  else if (e > 0) classification = 'editable-faq-present-do-not-infer-producer';
+  else classification = h === 1 ? 'rendered-head-only' : 'rendered-body-only';
+  return {classification, counts};
+}
