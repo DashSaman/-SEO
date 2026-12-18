@@ -1,0 +1,63 @@
+{
+  "observed": "2026-12-18 / 04:01 Asia/Tehran cycle",
+  "results": [
+    {
+      "url": "https://mytel.one/mytelphone/",
+      "http": 200,
+      "canonicalMatches": true,
+      "htmlNoindex": false,
+      "exactSitemapRecords": 1
+    },
+    {
+      "url": "https://tehnet.ir/learn/mikrotik/mtcna/",
+      "http": 200,
+      "canonicalMatches": true,
+      "htmlNoindex": false,
+      "exactSitemapRecords": 1
+    },
+    {
+      "url": "https://tehnet.ir/lab/poe-budget-calculator/",
+      "http": 200,
+      "canonicalMatches": true,
+      "htmlNoindex": false,
+      "exactSitemapRecords": 1
+    },
+    {
+      "url": "https://tehnet.ir/services/network-support-tehran/",
+      "http": 200,
+      "canonicalMatches": true,
+      "htmlNoindex": false,
+      "exactSitemapRecords": 1
+    },
+    {
+      "url": "https://tehnet.ir/network-support-contract-guide/",
+      "http": 200,
+      "canonicalMatches": true,
+      "htmlNoindex": false,
+      "exactSitemapRecords": 1
+    }
+  ],
+  "childSitemaps": [
+    {
+      "url": "https://tehnet.ir/wp-sitemap-posts-page-1.xml",
+      "status": 200,
+      "records": 42
+    },
+    {
+      "url": "https://tehnet.ir/wp-sitemap-posts-post-1.xml",
+      "status": 200,
+      "records": 111
+    },
+    {
+      "url": "https://mytel.one/page-sitemap.xml",
+      "status": 200,
+      "records": 44
+    }
+  ],
+  "limitations": [
+    "Public HTML inspection plus exact loc in raw sitemap, not actual Google indexation.",
+    "X-Robots-Tag and Googlebot-specific responses are not verified; indexing and ranking unknown.",
+    "Site percentages and number of sitemap records do not imply indexed-page count."
+  ],
+  "next": "With verified GSC access, inspect these exact five pages first and compare indexed status and Google-selected canonical. For already eligible pages with little impression, check query by page and intent before changing meta or creating new content. No robots or sitemap edit made."
+}
