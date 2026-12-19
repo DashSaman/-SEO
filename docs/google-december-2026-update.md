@@ -2,6 +2,14 @@
 
 Reviewed 2026-12-13. Workstream google-december-2026. **Research snapshot; NOT site recovery verification.**
 
+## 0. Official rollout correction — verified 2026-12-19
+
+The December core update was released on **December 2, 2026** and finished on **December 18, 2026**. November 24 is the preannouncement, not rollout start. The historical December 13 snapshot below is retained for auditability and is superseded only on this point. [Official incident](https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X)
+
+The January 2027 entry is a preannouncement, not evidence that rollout has begun. [Official incident](https://status.search.google.com/incidents/fU879N8NogSGvAqh2dqp)
+
+For a weekday-matched Web search read, compare **Dec 19–25 vs Nov 25–Dec 1** (Pacific reporting dates) only after all seven post-rollout days are finalized in Search Console. Review each property separately with page/query, brand mix and device controls; keep separately verified downtime, releases and indexing changes in the timeline. If data is sparse, report counts and uncertainty, not a causal conclusion. P0 remediation does not wait. [Google guidance](https://developers.google.com/search/docs/ranking/core-updates)
+
 ## 1. Verified timeline and confidence
 
 | Date (2026) | Class | Event |
