@@ -325,3 +325,7 @@ A practical remediation priority:
 12. **iteration based on business outcomes**
 
 This order is dependency-aware: there is little value polishing schema or copy on pages that cannot be crawled/indexed correctly.
+
+## December 2026 incident response and reporting update (reviewed 2026-12-13)
+
+See [December 2026 Google ranking turbulence and recovery protocol](google-december-2026-update.md) for verified spam rollout dates, preannounced (start not yet confirmed) core update, industry volatility caveats, matched-cohort diagnostics, content/spam review, new AI reporting and API scope, and TehNet/MyTel application. This is a scoped dated research addition, not a full refresh of this reference or a verified ranking outcome.
