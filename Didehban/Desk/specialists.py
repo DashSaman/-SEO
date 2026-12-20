@@ -232,6 +232,9 @@ def execute(text,p,previous=None,failures=None):
     if payload['prior']:conversation.append(dict(role='assistant',content=payload['prior']))
     conversation.append(dict(role='user',content=('شواهد صفحه برای استفاده در صورت ارتباط با درخواست\n'+evidence[:1450]+'\n' if d else '')+'درخواست من\n'+text[:2100]))
     draft=model(conversation)
+    if 'content'in kinds:
+     draft=editorial.clean_generated_draft(draft)
+     if not draft:raise ValueError('empty cleaned draft')
     if check_request(draft[:2500]):raise ValueError()
     issues=editorial.review(draft,True) if 'content'in kinds else editorial.block(draft)
     if issues:draft+='\n\n🔎 پیش از استفاده بازبینی شود • '+'، '.join(issues)

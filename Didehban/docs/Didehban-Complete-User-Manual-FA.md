@@ -65,7 +65,7 @@ ZIP و Bootstrap.ps1 را از یک نسخه دریافت و هش SHA-256 را �
 در صورت خطای SHA-256 دوباره فایل سالم را دریافت کنید. آدرس پنل پس از شروع وظیفه Didban-Panel برابر http://127.0.0.1:17861/ است. فایل‌های استخراج موقت برای بررسی باقی می‌مانند.
 
 ```powershell
-powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\Bootstrap.ps1 -Archive ".\Didehban-2026.12.20.5.zip" -Sha256 "4799f1cf5c94c1fc17af433404848ee0483c9e8ab4d4ad85f512c55b88f335ac" -Destination "C:\Didban-2026.12.20.5"
+powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\Bootstrap.ps1 -Archive ".\Didehban-2026.12.20.5.zip" -Sha256 "f965ffc25c4949553beaacdce5940df535a3b6ff96064f4bf49152d4c0362542" -Destination "C:\Didban-2026.12.20.5"
 ```
 
 ## 5. نصب روی ویندوز تازه
