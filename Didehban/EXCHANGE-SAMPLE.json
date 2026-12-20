@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "site": "mytel.one",
+  "observations": [
+    {
+      "url": "https://mytel.one/pricing/",
+      "impressions": 0,
+      "clicks": 0,
+      "days": 28
+    }
+  ]
+}

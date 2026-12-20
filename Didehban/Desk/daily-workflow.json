@@ -1,0 +1,116 @@
+{
+  "name": "Didban | Daily decision",
+  "id": "DidbanDaily2026A",
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "nodes": [
+    {
+      "id": "a",
+      "name": "Start",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "b",
+      "name": "Local counters",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        240,
+        0
+      ],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "c0",
+              "name": "sites",
+              "value": 0,
+              "type": "number"
+            },
+            {
+              "id": "c1",
+              "name": "unavailable",
+              "value": 0,
+              "type": "number"
+            },
+            {
+              "id": "c2",
+              "name": "urgent",
+              "value": 0,
+              "type": "number"
+            },
+            {
+              "id": "c3",
+              "name": "changed",
+              "value": 0,
+              "type": "number"
+            },
+            {
+              "id": "c4",
+              "name": "missing",
+              "value": 0,
+              "type": "number"
+            }
+          ]
+        },
+        "options": {}
+      }
+    },
+    {
+      "id": "c",
+      "name": "Daily decision",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        480,
+        0
+      ],
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "decision",
+              "name": "decision",
+              "type": "string",
+              "value": "={{ $json.unavailable > 0 ? 'restore' : $json.urgent > 0 ? 'review' : $json.changed > 0 ? 'verify' : $json.missing > 0 ? 'measure' : 'monitor' }}"
+            }
+          ]
+        },
+        "includeOtherFields": true,
+        "options": {}
+      }
+    }
+  ],
+  "connections": {
+    "Start": {
+      "main": [
+        [
+          {
+            "node": "Local counters",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Local counters": {
+      "main": [
+        [
+          {
+            "node": "Daily decision",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

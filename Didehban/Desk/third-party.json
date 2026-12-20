@@ -1,0 +1,24 @@
+{
+  "vazirmatn.woff2": {
+    "source": "https://raw.githubusercontent.com/rastikerdar/vazirmatn/v33.003/fonts/webfonts/Vazirmatn%5Bwght%5D.woff2",
+    "sha256": "4e3fa217d38fdafc1fea4414ceb58ca5e662cf0ab5fa735a8c8c20e8b42cad92"
+  },
+  "OFL-Vazirmatn.txt": {
+    "source": "https://raw.githubusercontent.com/rastikerdar/vazirmatn/v33.003/OFL.txt",
+    "sha256": "17e355067c8284f47743a1ee3b1ef7ff684ff0601eda357f9353b10b3016ab31"
+  },
+  "stopwords-fa.json": {
+    "source": "https://raw.githubusercontent.com/stopwords-iso/stopwords-fa/master/stopwords-fa.json",
+    "sha256": "99ef037eb13da53dbe1f380e9cf2ac6a60d65bedc1d0b58eb5ecd49a5f98a12d"
+  },
+  "LICENSE-stopwords.txt": {
+    "source": "https://raw.githubusercontent.com/stopwords-iso/stopwords-fa/master/LICENSE",
+    "sha256": "27403c9741017239dc227eab9d6118c7c0569b199b42a853bd4ffbca898b1007"
+  },
+  "persiantools-6.3.0-py3-none-any.whl": {
+    "source": "https://pypi.org/project/persiantools/6.3.0/",
+    "sha256": "558c87f7001dff55d291f14c586ef12b64b2b35d10906ea9a891738817ec248d",
+    "repository": "https://github.com/majiidd/persiantools",
+    "license": "See embedded .dist-info/licenses"
+  }
+}

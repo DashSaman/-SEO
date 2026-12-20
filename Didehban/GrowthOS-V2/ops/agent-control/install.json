@@ -1,0 +1,27 @@
+{
+  "after": {
+    "growth-plan.json": "133b344948a3fb030216f51c5a4c6c705c759aff3a1de408a694e39e360de68b",
+    "growth-skills.lock": "0a5afd6850dd608a251b6bdbdeb2732585e5de5d19a57fe6e9c94cadfcf8d3c8",
+    "growth_check.py": "55ddff4108e8bc06d5532f4b3498983ed3bab9a0a232c7dc5cc930a7981018b1",
+    "growth30.py": "03a0f31d6015c61c71d1201dc42d372e02ca11618a62c7fb9515fd2b216a1e69",
+    "growth-os/skills/conversion-review/SKILL.md": "7710575c4240a8c7d17c1ae0a9778c086c157d12dcccfeaa6edba11a235828eb",
+    "growth-os/skills/search-evidence/SKILL.md": "03c32d16d4b512ef7b169597ae6b1b55105f89b5006c4a172b968e1cc96b8d96",
+    "growth-os/skills/policy-review/SKILL.md": "f70bf5ed419fe4dafcdd638d9a7e9330cd82c17fe028ae48a6da7a8deb2ce80a",
+    "growth-os/skills/competitor-diff/SKILL.md": "d40e2a32f278fb305b9d4ed4a58af3b50fe008e966d89f817884ead576f68a46",
+    "growth-os/skills/weekly-allocation/SKILL.md": "33c9edf6742d8ba4e95f2c88b6fe9dcdacceb3511815f2731ac97adf6a13b224",
+    "hub.js": "4e99f85879593579f127fd22ac42fecf0e7d0a04fa1ecd55a0cd1b42ff2dc5a3",
+    "progress.py": "7523d71ddbbdda9cfce6f93f0f28e36a62b245aea04693df6ea63361de407772",
+    "portable.py": "9ed7df8735c3da775a415e4f56826c557f3cf02d042411c8df014e58dd796a50",
+    "daily.py": "c0b54203021242b85f3fa27e2ca4834568cff1a9e74f612b589bfbbf0627118c",
+    "growth_counts.py": "a086a11d51a28151a94f3f37eb9742ce5b77e31e9bf32e7426b52ccb820c3283",
+    "growth_signals.py": "eb1441c3874cfc03a860713987321295002c2fb35e8b429940d6daf7a761fda7",
+    "sources.py": "9d2ed65a8564b2311f467d340ee90c65ccea73117b13245cc7cef0b9c1acb334",
+    "supervisor.py": "36fc145b90d763f5e85875704584946ceacf46c0df5ae71c4d67f3d489308c35",
+    "execution.py": "2c79d22d06a3f66f900e267a75e94484333a482adfc9794ce4d76587ceb916f8",
+    "dashboard.py": "997c5bb2319c3ed7db8734f764a071c6020d6cfac8963d3800818e997ebc6c39"
+  },
+  "before": {},
+  "tests": {
+    "release": "initial package"
+  }
+}

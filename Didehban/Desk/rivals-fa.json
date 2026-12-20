@@ -1,0 +1,246 @@
+{
+  "mytel.one": [
+    {
+      "name": "ویرا",
+      "url": "https://virasoftware.com/call-center-software",
+      "target": "https://mytel.one/voip-crm/",
+      "topic": "یکپارچگی CRM"
+    },
+    {
+      "name": "نت یک",
+      "url": "https://netyek.net/voip/",
+      "target": "https://mytel.one/business-pbx/",
+      "topic": "تلفن سازمانی"
+    },
+    {
+      "name": "ایزابل ایران",
+      "url": "https://issabel.ir/fa/installation",
+      "target": "https://mytel.one/issabel-call-center-panel/",
+      "topic": "راه‌اندازی ایزابل"
+    },
+    {
+      "name": "ویپ ایران",
+      "url": "https://forum.voipiran.io/d/484-ماژول-گزارش-گیری",
+      "target": "https://mytel.one/issabel-call-center-panel/",
+      "topic": "گزارش‌گیری تماس"
+    },
+    {
+      "name": "الوویپ",
+      "url": "https://alovoip.ir/price/",
+      "target": "https://mytel.one/pricing/",
+      "topic": "تعرفه و انتخاب"
+    },
+    {
+      "name": "آریا نت اسپادانا",
+      "url": "https://arianetespadana.com/voip-calc.html",
+      "target": "https://mytel.one/pricing/",
+      "topic": "برآورد هزینه"
+    },
+    {
+      "name": "ای کالر",
+      "url": "https://icaller.ir/خدمات-اتصال-crm-به-voip/",
+      "target": "https://mytel.one/voip-crm/",
+      "topic": "اتصال به CRM"
+    },
+    {
+      "name": "کاواک",
+      "url": "https://kavak.ir/call-center/",
+      "target": "https://mytel.one/voip-crm/",
+      "topic": "اتصال مرکز تماس به CRM"
+    },
+    {
+      "name": "نویان",
+      "url": "https://noviyan.com/solutions/voip/",
+      "target": "https://mytel.one/business-pbx/",
+      "topic": "تلفن سازمانی"
+    },
+    {
+      "name": "ورکانو",
+      "url": "https://workano.com/",
+      "target": "https://mytel.one/business-pbx/",
+      "topic": "تلفن ابری"
+    },
+    {
+      "name": "ست‌ایران",
+      "url": "https://setiran.com/محصولات/مرکز-تماس/",
+      "target": "https://mytel.one/call-center/",
+      "topic": "پیاده‌سازی مرکز تماس"
+    },
+    {
+      "name": "اودووان",
+      "url": "https://odooone.com/odoo-call-center-software",
+      "target": "https://mytel.one/voip-crm/",
+      "topic": "یکپارچگی تماس و CRM"
+    },
+    {
+      "name": "دایالینگ",
+      "url": "https://dialing.ir/cloud-pbx-vs-cloud-call-center/",
+      "target": "https://mytel.one/business-pbx/",
+      "topic": "تلفن و مرکز تماس ابری"
+    },
+    {
+      "name": "پیام‌گستر",
+      "url": "https://www.payamgostar.com/fa/products/call-center/overview",
+      "target": "https://mytel.one/voip-crm/",
+      "topic": "سانترال و CRM"
+    },
+    {
+      "name": "پیکوسیستم",
+      "url": "https://pikosystem.com/network/voip/",
+      "target": "https://mytel.one/issabel-call-center-panel/",
+      "topic": "راه‌اندازی ایزابل"
+    },
+    {
+      "name": "فرتاک",
+      "url": "https://fartak.cloud/services-solution/network/voip/",
+      "target": "https://mytel.one/voip-support/",
+      "topic": "پشتیبانی ویپ"
+    },
+    {
+      "name": "ایده‌آل",
+      "url": "https://blog.idehal.org/issabel-installation/",
+      "target": "https://mytel.one/issabel-call-center-panel/",
+      "topic": "نصب ایزابل"
+    },
+    {
+      "name": "آرنیکال",
+      "url": "https://arnikaware.com/products/arnical.html",
+      "target": "https://mytel.one/call-reporting/",
+      "topic": "گزارش‌گیری ایزابل"
+    },
+    {
+      "name": "کیمیاسافت",
+      "url": "https://kimiasoft.com/voip-crm/",
+      "target": "https://mytel.one/voip-crm/",
+      "topic": "اتصال ایزابل و CRM"
+    },
+    {
+      "name": "سپنتا",
+      "url": "https://sepantamcs.com/cloud-call-center",
+      "target": "https://mytel.one/business-pbx/",
+      "topic": "مرکز تلفن ابری"
+    }
+  ],
+  "tehnet.ir": [
+    {
+      "name": "واریان",
+      "url": "https://varianet.ir/services/network-support/",
+      "target": "https://tehnet.ir/services/network-support-tehran/",
+      "topic": "پشتیبانی شبکه"
+    },
+    {
+      "name": "آیتی مطمئن",
+      "url": "https://trustit.ir/network-support/",
+      "target": "https://tehnet.ir/services/network-support-tehran/",
+      "topic": "پشتیبانی سازمانی"
+    },
+    {
+      "name": "باوند",
+      "url": "https://bavandeng.com/network-support-service/",
+      "target": "https://tehnet.ir/services/network-support-tehran/",
+      "topic": "خدمات پشتیبانی"
+    },
+    {
+      "name": "کارگاه آی‌تی",
+      "url": "https://it-workshop.ir/",
+      "target": "https://tehnet.ir/services/network-support-tehran/",
+      "topic": "پشتیبانی فناوری اطلاعات"
+    },
+    {
+      "name": "عصر ارتباط",
+      "url": "https://iranhelpdesk.com/قرارداد-پشتیبانی-شبکه/",
+      "target": "https://tehnet.ir/network-support-contract-guide/",
+      "topic": "قرارداد خدمات"
+    },
+    {
+      "name": "نت پایش",
+      "url": "https://netpayesh.com/category/آموزش-شبکه/",
+      "target": "https://tehnet.ir/learn/mikrotik/",
+      "topic": "آموزش میکروتیک"
+    },
+    {
+      "name": "هینزا",
+      "url": "https://hinzaco.com/network-support/",
+      "target": "https://tehnet.ir/services/network-support-tehran/",
+      "topic": "پشتیبانی شبکه"
+    },
+    {
+      "name": "امدادشبکه",
+      "url": "https://emdadshabake.ir/comprehensive-it-network-services-tehran/",
+      "target": "https://tehnet.ir/services/network-setup-tehran/",
+      "topic": "راه‌اندازی شبکه"
+    },
+    {
+      "name": "ترازنت",
+      "url": "https://taraznet.com/network-support/",
+      "target": "https://tehnet.ir/services/network-support-tehran/",
+      "topic": "نگهداری سرور"
+    },
+    {
+      "name": "کاما",
+      "url": "https://kama-ai.com/security",
+      "target": "https://tehnet.ir/services/network-security/",
+      "topic": "امنیت زیرساخت"
+    },
+    {
+      "name": "رایاسک",
+      "url": "https://rayasec.com/about/raya-ertebatat-saeid-rayasec-co/",
+      "target": "https://tehnet.ir/services/network-security/",
+      "topic": "امنیت شبکه"
+    },
+    {
+      "name": "مدیرشبکه",
+      "url": "https://www.modir-shabake.com/product/میکروتیک-mikrotik-mtcna-2022/",
+      "target": "https://tehnet.ir/learn/mikrotik/mtcna/",
+      "topic": "آموزش MTCNA"
+    },
+    {
+      "name": "رامتین",
+      "url": "https://ramtiin.ir/آموزش-میکروتیک/",
+      "target": "https://tehnet.ir/learn/mikrotik/",
+      "topic": "آموزش میکروتیک"
+    },
+    {
+      "name": "آی‌تی‌خانه",
+      "url": "https://itkhaneh.com/active-network-services/",
+      "target": "https://tehnet.ir/services/network-setup-tehran/",
+      "topic": "خدمات اکتیو"
+    },
+    {
+      "name": "رهاکو",
+      "url": "https://rahaco.net/virtualization/server-virtualization/",
+      "target": "https://tehnet.ir/services/server-virtualization/",
+      "topic": "مجازی‌سازی سرور"
+    },
+    {
+      "name": "وینوسرور",
+      "url": "https://vinoserver.com/vdi/",
+      "target": "https://tehnet.ir/services/server-virtualization/",
+      "topic": "مجازی‌سازی دسکتاپ"
+    },
+    {
+      "name": "پرهام",
+      "url": "https://parhamtn.com/product/کابل-شبکه-cat6-sftp-outdoor-نگزنس/",
+      "target": "https://tehnet.ir/product/tn-sn-16584/",
+      "topic": "خرید کابل شبکه"
+    },
+    {
+      "name": "آی‌تی‌شبکه",
+      "url": "https://itshabake.com/product-category/all-products/passive/network-cable/legrand-lan-cable/",
+      "target": "https://tehnet.ir/product/tn-sn-16585/",
+      "topic": "کابل شبکه لگراند"
+    },
+    {
+      "name": "ایران‌کابل",
+      "url": "https://irancablestore.com/product/کابل-شبکه-cat6-sftp-outdoor-legrand-دو-روکش-بدون-تست/",
+      "target": "https://tehnet.ir/product/tn-sn-16584/",
+      "topic": "کابل بیرونی CAT6"
+    },
+    {
+      "name": "نت‌نتی",
+      "url": "https://shop.netnety.net/product/کابل-شبکه-cat-6-sftp-نگزنس-بدون-تست/",
+      "target": "https://tehnet.ir/product/tn-sn-16584/",
+      "topic": "کابل نگزنس"
+    }
+  ]
+}

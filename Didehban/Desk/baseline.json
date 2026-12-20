@@ -1,0 +1,44 @@
+{
+  "mytel.one": {
+    "name": "مایتل",
+    "pages": [],
+    "coverage": {},
+    "kws": [],
+    "compet": [],
+    "tasks": [],
+    "frag": [],
+    "trend": [],
+    "queries": [],
+    "mobile": [],
+    "devices": [],
+    "totals": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "ai": [],
+    "sources": {}
+  },
+  "tehnet.ir": {
+    "name": "تهران نتورک",
+    "pages": [],
+    "coverage": {},
+    "kws": [],
+    "compet": [],
+    "tasks": [],
+    "frag": [],
+    "trend": [],
+    "queries": [],
+    "mobile": [],
+    "devices": [],
+    "totals": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "ai": [],
+    "sources": {}
+  }
+}

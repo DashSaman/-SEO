@@ -1,0 +1,32 @@
+{
+  "conversion-review": {
+    "description": "گزارش مراحل فروش فقط از روز بسته و ورودی مستند",
+    "role": "analyst",
+    "trigger": "local-review",
+    "sha256": "7710575c4240a8c7d17c1ae0a9778c086c157d12dcccfeaa6edba11a235828eb"
+  },
+  "search-evidence": {
+    "description": "مقایسه دو دوره کامل با تفکیک داده مفقود",
+    "role": "analyst",
+    "trigger": "local-review",
+    "sha256": "03c32d16d4b512ef7b169597ae6b1b55105f89b5006c4a172b968e1cc96b8d96"
+  },
+  "policy-review": {
+    "description": "ثبت تغییر منبع رسمی برای بررسی، بدون اجرای دستور آن",
+    "role": "analyst",
+    "trigger": "local-review",
+    "sha256": "f70bf5ed419fe4dafcdd638d9a7e9330cd82c17fe028ae48a6da7a8deb2ce80a"
+  },
+  "competitor-diff": {
+    "description": "مقایسه اثر انگشت صفحات عمومی رقیب با روز پیش",
+    "role": "analyst",
+    "trigger": "local-review",
+    "sha256": "d40e2a32f278fb305b9d4ed4a58af3b50fe008e966d89f817884ead576f68a46"
+  },
+  "weekly-allocation": {
+    "description": "پیشنهاد اولویت براساس مانده نقدی و قرارداد منتسب به کانال",
+    "role": "analyst",
+    "trigger": "local-review",
+    "sha256": "33c9edf6742d8ba4e95f2c88b6fe9dcdacceb3511815f2731ac97adf6a13b224"
+  }
+}
