@@ -1,6 +1,7 @@
 """Local-only Persian SEO desk, Python 3.12. No external publication or desktop automation."""
 import base64,datetime,hashlib,hmac,html,http.client,http.server,ipaddress,json,os,re,secrets,shutil,sqlite3,ssl,subprocess,sys,tempfile,threading,time
 from pathlib import Path
+from contextlib import contextmanager
 from html.parser import HTMLParser
 from urllib.parse import urlsplit
 from machine import health,displays
@@ -12,10 +13,13 @@ LOCK=threading.RLock();BUSY=threading.Lock();STOP=threading.Event()
 KEY=secrets.token_urlsafe(32)
 DB=DATA/'local.sqlite3'
 def now():return datetime.datetime.now().astimezone().isoformat(timespec='seconds')
+@contextmanager
 def db():
  con=sqlite3.connect(DB,timeout=10)
- con.execute('CREATE TABLE IF NOT EXISTS state (key TEXT PRIMARY KEY, value TEXT NOT NULL)')
- return con
+ try:
+  con.execute('CREATE TABLE IF NOT EXISTS state (key TEXT PRIMARY KEY, value TEXT NOT NULL)')
+  with con:yield con
+ finally:con.close()
 def initial():return dict(version=1,mode='paused',agents={'watch':True,'report':True,'draft':True},interval=6,records=[],done=[],roles={},last=0,logs=[],queue=[],projects=[],model='qwen3:0.6b')
 def state():
  with LOCK,db() as c:

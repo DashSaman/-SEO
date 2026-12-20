@@ -170,6 +170,13 @@ def build(c,d,t,pl,lib,window):
  current=brief(d,today,week,opps,pl);tomorrow=brief(d,today+dt.timedelta(days=1),week,opps,pl)
  label='روز '+str(n)+' از ۳۰'if 1<=n<=30 else 'پایش پس از دوره'
  q=[label+' • '+str(today)+' • '+d]
+ if d=='mytel.one':
+  accepted=a.read('growth30:mytel-accepted',{})
+  if accepted.get('ok')and 0<=t-accepted.get('at',0)<7200:
+   f['accepted_mail']=accepted
+   count=sum(x['accepted_mail']for x in accepted['rows'])
+   q.append('پایش فرم مایتل از '+accepted['start']+' • '+str(count)+' پذیرش ارسال ایمیل ثبت شد. تحویل به صندوق، مشتری یکتا و دادهٔ قبل از فعال‌سازی مشخص نیست.')
+  elif accepted:q.append('آخرین شمارش پذیرش ارسال فرم مایتل تازه یا تأییدشده نیست.')
  if d=='tehnet.ir':
   counts=a.read('growth30:tn-handling',{})
   if counts.get('ok')and 0<=t-counts.get('at',0)<108000:
@@ -230,6 +237,11 @@ def cycle(d,t=None):
   import growth_counts
   growth_counts.refresh()
   snap=a.read(growth_counts.KEY,{})
+  if snap:k+='|'+str(snap.get('at',0))
+ elif d=='mytel.one':
+  import growth_counts
+  growth_counts.refresh_mytel()
+  snap=a.read(growth_counts.MYTEL_KEY,{})
   if snap:k+='|'+str(snap.get('at',0))
  with db()as c:owner=claim(c,k,d,t)
  if not owner:return 'skip'

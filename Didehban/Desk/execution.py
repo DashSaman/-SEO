@@ -69,6 +69,10 @@ def db():
         CREATE TABLE IF NOT EXISTS exchange(
             digest TEXT PRIMARY KEY, site TEXT NOT NULL, imported TEXT NOT NULL, revision INTEGER NOT NULL
         );
+        CREATE TABLE IF NOT EXISTS briefs(
+            site TEXT NOT NULL, day TEXT NOT NULL, task TEXT NOT NULL,
+            payload TEXT NOT NULL, PRIMARY KEY(site,day)
+        );
         """)
         with connection:
             yield connection
@@ -93,6 +97,8 @@ def validate_task(task):
         public_destination(task["destination"],task["site"])
 
 def public_destination(value, site):
+    if not re.fullmatch(r"[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?(?:\.[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?)+",site):
+        raise ValueError("site")
     u = urlsplit(value)
     if u.scheme != "https" or u.hostname != site or u.netloc != site or u.query or u.fragment or not u.path.startswith("/"):
         raise ValueError("destination")
@@ -182,8 +188,9 @@ def summary():
         campaigns=c.execute("SELECT count(*) FROM campaigns").fetchone()[0]
         events=c.execute("SELECT count(*) FROM event").fetchone()[0]
         changes=c.execute("SELECT count(*) FROM history").fetchone()[0]
+        briefs=c.execute("SELECT count(*) FROM briefs").fetchone()[0]
         check=c.execute("PRAGMA quick_check").fetchone()[0]
-    return dict(schema=SCHEMA,at=stamp(),tasks=len(items),counts=counts,eligible=sum(t["eligible"] for t in items),acceptancePercent=round(100*counts["DONE"]/max(1,len(items)),1),campaigns=campaigns,testEvents=events,history=changes,integrity=check,marketingExternal="BLOCKED",paidCalls=0)
+    return dict(schema=SCHEMA,at=stamp(),tasks=len(items),counts=counts,eligible=sum(t["eligible"] for t in items),acceptancePercent=round(100*counts["DONE"]/max(1,len(items)),1),campaigns=campaigns,testEvents=events,briefs=briefs,history=changes,integrity=check,marketingExternal="BLOCKED",paidCalls=0)
 
 def snapshot(destination):
     """Verified private SQLite backup. The destination must be a new local file."""
@@ -255,6 +262,27 @@ def exchange_import(path, allowed_sites):
         c.execute("INSERT OR IGNORE INTO exchange VALUES(?,?,?,?)",(h,site,stamp(),1))
     return h
 
+def daily_brief(site, day=None):
+    """Create one local, source-bound editorial review per active site per Tehran day."""
+    day=day or dt.datetime.now(TZ).date().isoformat()
+    if dt.date.fromisoformat(day).isoformat()!=day:raise ValueError("day")
+    items=[t for t in worklist() if t["site"]==site and t["eligible"] and t.get("destination")]
+    with db() as c:
+        previous=c.execute("SELECT payload FROM briefs WHERE site=? AND day=?",(site,day)).fetchone()
+        if previous is None:
+            past={r[0] for r in c.execute("SELECT task FROM briefs WHERE site=? ORDER BY day DESC LIMIT 7",(site,))}
+            items=[t for t in items if t["id"] not in past]
+            if not items:return None
+            t=items[0]
+            payload=dict(schema=1,site=site,day=day,task=t["id"],destination=public_destination(t["destination"],site),
+                         title=t["title"],action=t["action"],sources=t["sources"],evidence=t["evidence"],acceptance=t["acceptance"],
+                         status="REVIEW_REQUIRED",autoPublished=False,paidCalls=0)
+            c.execute("INSERT OR IGNORE INTO briefs VALUES(?,?,?,?)",(site,day,t["id"],encode(payload)))
+            previous=c.execute("SELECT payload FROM briefs WHERE site=? AND day=?",(site,day)).fetchone()
+        payload=json.loads(previous["payload"])
+    atomic(DATA/"Briefs"/site/(day+".json"),encode(payload))
+    return payload
+
 def report():
     result=summary()
     items=worklist()
@@ -270,6 +298,7 @@ def review_cycle():
     for d in daily.directory():
         if d["active"]:
             refresh_suggestions(d["d"],daily.read("roadmap:"+d["d"],{}))
+            daily_brief(d["d"])
     return report()
 
 def main():

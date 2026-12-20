@@ -47,3 +47,45 @@ def refresh():
   info=dict(at=now,ok=False,error=type(e).__name__,due=now+(86400 if tries>=3 else 3600),retries=0 if tries>=3 else tries)
  a.save(KEY,info)
  return info
+
+# CF7 accepted-mail counts, from the scoped aggregate-only MU plugin.
+MYTEL_KEY='growth30:mytel-accepted'
+MYTEL_START='2026-12-20'
+MYTEL_SQL="""SET SESSION max_statement_time=5; START TRANSACTION READ ONLY;
+SELECT SUBSTRING(option_name,LENGTH('didban_cf7_accepted_')+1),option_value
+FROM wp_options WHERE option_name REGEXP '^didban_cf7_accepted_[0-9]{8}$'
+AND option_value REGEXP '^[0-9]{1,8}$' ORDER BY option_name DESC LIMIT 90;
+ROLLBACK;"""
+MYTEL_SCRIPT=r'''import subprocess as sp,json
+r=sp.run(['docker','exec','-i','mytel-wp-db','sh','-c','export MYSQL_PWD="$MARIADB_PASSWORD"; exec mariadb -N -B -u"$MARIADB_USER" "$MARIADB_DATABASE"'],input=SQL,text=True,capture_output=True,timeout=12,check=True)
+rows=[line.split() for line in r.stdout.splitlines() if line.strip()]
+assert all(len(row)==2 for row in rows)
+print(json.dumps([[day,int(count)] for day,count in rows]))
+'''
+def validate_mytel(rows):
+ import datetime as dt
+ if type(rows)is not list or len(rows)>90:raise ValueError('accepted count rows')
+ today=dt.datetime.now(dt.timezone(dt.timedelta(hours=3,minutes=30))).date()
+ seen=set();out=[]
+ for row in rows:
+  if type(row)is not list or len(row)!=2 or type(row[0])is not str or not re.fullmatch('[0-9]{8}',row[0]) or type(row[1])is not int or not 0<=row[1]<=99999999:raise ValueError('accepted count row')
+  day=dt.datetime.strptime(row[0],'%Y%m%d').date()
+  if not dt.date.fromisoformat(MYTEL_START)<=day<=today or day in seen:raise ValueError('accepted count date')
+  seen.add(day);out.append(dict(day=day.isoformat(),accepted_mail=row[1]))
+ return sorted(out,key=lambda a:a['day'])
+def probe_mytel():
+ if os.environ.get('PERSIAN_DESK_TEST_DATA')or os.name!='nt':raise ValueError('isolated')
+ alias=a.read('private:storage-alias','')
+ if not re.fullmatch('[a-zA-Z0-9][a-zA-Z0-9-]{0,47}',alias):raise ValueError('offline')
+ ssh=Path(os.environ['SystemRoot'])/'System32/OpenSSH/ssh.exe'
+ command=[str(ssh),'-T','-o','BatchMode=yes','-o','StrictHostKeyChecking=yes','-o','ClearAllForwardings=yes','-o','ConnectTimeout=6',alias,'python3 -B -']
+ r=subprocess.run(command,input=('SQL='+repr(MYTEL_SQL)+'\n'+MYTEL_SCRIPT).encode('ascii'),timeout=24,check=True,capture_output=True,creationflags=subprocess.CREATE_NO_WINDOW)
+ if len(r.stdout)>8192:raise ValueError('size')
+ return validate_mytel(json.loads(r.stdout))
+def refresh_mytel():
+ if os.environ.get('PERSIAN_DESK_TEST_DATA') or not a.read('private:growth-mytel-cf7-enabled',False):return
+ now=int(time.time());prior=a.read(MYTEL_KEY,{})
+ if now<prior.get('due',0):return prior
+ try:info=dict(at=now,ok=True,rows=probe_mytel(),start=MYTEL_START,due=now+3600)
+ except Exception as e:info=dict(at=now,ok=False,error=type(e).__name__,start=MYTEL_START,due=now+3600)
+ a.save(MYTEL_KEY,info);return info
