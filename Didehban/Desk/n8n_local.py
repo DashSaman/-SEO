@@ -7,6 +7,17 @@ cmd=['wsl.exe','-d','Ubuntu-24.04','--exec','/usr/bin/docker','run','--rm','--na
 def aggregate(rows):
  counts={'sites':len(rows),'unavailable':sum(bool(x.get('error')) for x in rows),'urgent':sum(x.get('urgent',0) for x in rows),'changed':sum(x.get('changed',0) for x in rows),'missing':sum(not x.get('fresh') for x in rows)}
  return counts
+def local_decision(counts):
+ # Mirrors the pinned, reviewed expression in daily-workflow.json.
+ required={'sites','unavailable','urgent','changed','missing'}
+ if set(counts)!=required or any(type(v) is not int or not 0<=v<=100000 for v in counts.values()):
+  raise ValueError('invalid counters')
+ decision='monitor'
+ for key,value in [('unavailable','restore'),('urgent','review'),('changed','verify'),('missing','measure')]:
+  if counts[key]>0:
+   decision=value
+   break
+ return dict(ok=True,decision=decision,seconds=0,counters=dict(counts),engine='local')
 def execute(counts,debug=False):
  data=json.loads(FILE.read_text(encoding='utf8'));assert set(counts)=={'sites','unavailable','urgent','changed','missing'}
  for x in data['nodes'][1]['parameters']['assignments']['assignments']:
@@ -17,7 +28,7 @@ def execute(counts,debug=False):
   raw=r.stdout.decode('utf8','replace')
   match=re.search(r'"decision"\s*:\s*"(restore|review|verify|measure|monitor)"',raw)
   if r.returncode or not match or not re.search(r'"finished"\s*:\s*true',raw):return {'ok':False,'error':'n8n exit '+str(r.returncode)}
-  return dict(ok=True,decision=match[1],seconds=round(time.monotonic()-t,1),counters=counts)
+  return dict(ok=True,decision=match[1],seconds=round(time.monotonic()-t,1),counters=counts,engine='n8n')
  except (OSError,subprocess.TimeoutExpired) as e:return {'ok':False,'error':type(e).__name__}
 if __name__=='__main__':print(execute({'sites':2,'unavailable':0,'urgent':1,'changed':2,'missing':0},True))
 

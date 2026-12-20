@@ -327,13 +327,21 @@ def tick(seed=None):
    report(d)
   except Exception as e:log(d,'error','در اجرای نوبت خطا ثبت شد • '+type(e).__name__)
  previous=read('workflow',{})
- if up and now()-previous.get('at',0)>(86400 if previous.get('ok') else 21600):
+ if now()-previous.get('at',0)>(86400 if previous.get('ok') else 21600):
   counters=[]
   for row in active:
    r=project(row['d']);p=json.loads(r['payload']);g=p.get('gsc') or {}
    counters.append(dict(error=r['error'] or not p,urgent=sum(x['priority']==1 for x in p.get('items',[])),changed=sum(x.get('changed')is True for x in p.get('competitors',[])),fresh=bool(g.get('end') and (dt.date.today()-dt.date.fromisoformat(g['end'])).days<=5)))
-  result=n8n_local.execute(n8n_local.aggregate(counters));result['at']=now();save('workflow',result)
-  log('*','workflow','n8n • '+({'restore':'بررسی دسترسی','review':'بازبینی فوری','verify':'تغییر رقبا','measure':'نیاز به داده','monitor':'ادامه پایش'}.get(result.get('decision'),'در دسترس نبود. پایش مستقل ادامه دارد.')))
+  aggregate=n8n_local.aggregate(counters)
+  if up:
+   result=n8n_local.execute(aggregate)
+   if not result.get('ok'):
+    failure=result.get('error','unavailable')
+    result=n8n_local.local_decision(aggregate);result['fallbackReason']=failure
+  else:
+   result=n8n_local.local_decision(aggregate);result['fallbackReason']='WSL unavailable'
+  result['at']=now();save('workflow',result)
+  log('*','workflow',('n8n' if result.get('engine')=='n8n' else 'تصمیم محلی')+' • '+({'restore':'بررسی دسترسی','review':'بازبینی فوری','verify':'تغییر رقبا','measure':'نیاز به داده','monitor':'ادامه پایش'}.get(result.get('decision'),'در دسترس نبود. پایش مستقل ادامه دارد.')))
   for s in active:report(s['d'])
  last_copy=read('snapshot',{})
  if snapshot()!=last_copy:

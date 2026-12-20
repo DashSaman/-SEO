@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "version": "2026.12.20.2",
+  "version": "2026.12.20.3",
   "files": {
     "Desk/agent_jobs.py": "d6411cef6ce9c58f6836d775fb1d5ba041847503848a423b0dd50f71e1aa054c",
     "Desk/baseline.json": "eeb82311cc360442c0dc07d5c7ab6e0631e3bfc17e9eddb9d75ee3d06a5f3eaf",
     "Desk/catalog.py": "2013881516b5a5fa18bc0b594907a0bb9a0ae223cbc41a2e62a63b6891493867",
     "Desk/compare.py": "9458885fe6e80709468651e3a720a353ab4e77b88d6cd7121d8868372556fa9b",
     "Desk/daily-workflow.json": "5fa5a608b2d2e15e10b7eea31c66d9d7d52ba0c2864b81b499ee8da045093a9d",
-    "Desk/daily.py": "c0b54203021242b85f3fa27e2ca4834568cff1a9e74f612b589bfbbf0627118c",
+    "Desk/daily.py": "8352e2de2fc698387d620fd759bc044a0cd9f8c98ec215704bc0829fd80b7ffa",
     "Desk/dashboard.py": "997c5bb2319c3ed7db8734f764a071c6020d6cfac8963d3800818e997ebc6c39",
     "Desk/desk.css": "1784ac983f7b4ec6fcbc7223f542a9fbbafcce3ddd68c710b7c1b92a199b005b",
     "Desk/desk.js": "581e3eaaca42e8c450bcfc68222e7c180ad6e7b47b9500080e157e2d053f3860",
@@ -43,7 +43,7 @@
     "Desk/machine.py": "6153126540dde71840cea01c3714a9510034a540c4f0649c8f3ca0d2cbf0c81b",
     "Desk/maintenance.py": "36e7313d1c423461d290a72c0158d4ed403a87fbcbd9a7d3fad5d87dd73deb46",
     "Desk/messenger.py": "70c3f69de2c339b39f63a632849c9932eeddc9663db672b82cbeeb65540fbc5d",
-    "Desk/n8n_local.py": "ca40fa916361859481a3cea778d467b08c9138e839de3d7e4f8e0b97d421f08b",
+    "Desk/n8n_local.py": "73d402f724ba2d012dab361c058723669d9952e16fedaa0058fbf356a91fd605",
     "Desk/OFL-Vazirmatn.txt": "17e355067c8284f47743a1ee3b1ef7ff684ff0601eda357f9353b10b3016ab31",
     "Desk/persiantools-6.3.0-py3-none-any.whl": "558c87f7001dff55d291f14c586ef12b64b2b35d10906ea9a891738817ec248d",
     "Desk/portable.py": "9ed7df8735c3da775a415e4f56826c557f3cf02d042411c8df014e58dd796a50",
@@ -65,7 +65,7 @@
     "EXCHANGE-SAMPLE.json": "fe7f6e6ab8bf71e159117458d6d1bd999fdf82b09afa06d41b53f37e1a78d4ed",
     "GrowthBridge/protego-0.7.0-py3-none-any.whl": "944638aaee608f6c83fcad442695f3f9381a60be8d5007248f46b00f201fa5fc",
     "GrowthOS-V2/Control.py": "9d9f310bad07933ca83bc744dd0a9e684990bf57e815145f8de36bc1ded9d95a",
-    "GrowthOS-V2/ops/agent-control/install.json": "3c021ec4320cd96f59ba750da9857d3f83d296052416a110912e26f2c7f8883a",
+    "GrowthOS-V2/ops/agent-control/install.json": "1eabf83b5fb3ec6a9ddf789f5e80413c0d1ba660c01f77a99af2ce62bd153ef9",
     "GrowthOS-V2/Pause-Mytel.cmd": "de662f5a4a4ab9aaa0ae7352a989c6b1139c74d684614723dd8146351a7be2d1",
     "GrowthOS-V2/Pause-Tehnet.cmd": "4f533e4e9008f36afdff7b33f9167999f6099bd1cac56b0cb1047dd010ea8589",
     "GrowthOS-V2/Restore-check.cmd": "9c896e6be3bb41fcb26f67aa52b4f2b62dacef3c73db5d12a5941dea961e2c8e",
@@ -79,7 +79,7 @@
     "Health.py": "b1ef3580120551849cbc09a33975b3a828a0504fade3684b361e6ab1299c3316",
     "Install.ps1": "bfa8f5042af766f7edbf1f33bd4a7f747fb91c37ceb7967700c853ad62d97a9d",
     "publication_check.py": "219d9c9428fe7453ca4df8547449b66248094cb2044eeb408ab99ca1230eff3c",
-    "README-EN.md": "771b9f680a0300439617e45a2eb90e19f20f88afaf3fc2cead7efd760cde4e38",
-    "README-FA.md": "cf85c5c0fc0ee98603f5f8f96d3c59804e6a34572e962ba4a6e4a7eb3c5a6216"
+    "README-EN.md": "6310c1036d147fe9f945cfa16ccd05134f80744bd16a19c7c93a99958bfddcd2",
+    "README-FA.md": "224d8294d78a587a706bf51b82c0072d5407b32dfb45694027f7a510b9114c13"
   }
 }

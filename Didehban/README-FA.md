@@ -1,4 +1,4 @@
-# دیدبان و GrowthOS – نسخه 2026.12.20.2
+# دیدبان و GrowthOS – نسخه 2026.12.20.3
 
 نسخه مستقل محلی برای ویندوز، شامل پنل، پایش، بررسی عمومی رقبا، صف پیشنهادها، گزارش فروش تجمیعی، پیش‌نویس کمپین و تبادل دستی Marketing. داده خصوصی دو برند، کلید، توکن، سوابق GSC و دفتر فروش در بسته توزیع نیست. دو سایت عمومی به عنوان نمونه ثبت شده‌اند و سایت‌های دیگر در پنل قابل افزودن‌اند.
 
@@ -6,7 +6,7 @@
 
 Python 3.12 به همراه requests و lxml از قبل نصب باشد. نسخه‌های وابستگی در Desk/requirements.txt مشخص است. قابلیت صوتی به مدل و وابستگی اختیاری نیاز دارد. برای اسکن عمومی، Protego به صورت wheel ثابت با SHA عرضه شده است. در پوشه استخراج‌شده اجرا کنید.
 
-    powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\Install.ps1 -Destination "C:\Didban-2026.12.20.2"
+    powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\Install.ps1 -Destination "C:\Didban-2026.12.20.3"
 
 این فرمان نسخه را در مسیر جدید نصب و آزمون اساسی را با داده جدا اجرا می‌کند. پس از اطمینان از اینکه سیستم دیگر نصب فعال ندارد، برای فعال‌کردن زمان‌بندهای موجود از Install.ps1 در یک مقصد خالی با -Enable استفاده کنید. اگر وظیفه متعلق به نصب دیگر است، نصب‌کننده با پیام مالکیت متوقف می‌شود. در سیستم دارای دیدبان فعال از پوشه موجود استفاده کنید. پنل در http://127.0.0.1:17861/ در دسترس است. از افشای نشست و تنظیمات اتصال خودداری کنید.
 
@@ -14,9 +14,9 @@ Python 3.12 به همراه requests و lxml از قبل نصب باشد. نسخ
 
 نسخه جدید در پوشه نسخه‌دار جدا نصب شود. ابتدا Verify و سلامت را اجرا کنید. در پنجره نگهداری، وظایف نسخه قبلی را متوقف و نسخه پشتیبان خصوصی تهیه کنید. ابزار خروجی انتقال پنل، نسخه خصوصی از پایگاه‌ها با حفظ جداسازی ارتباط‌ها ایجاد می‌کند. فایل SQLite صف با دستور Backup در مسیر خصوصی تازه ذخیره می‌شود. فایل‌های پایگاه را در حالت توقف برنامه و با مسیر تأییدشده جایگزین کنید. هر نسخه قدیمی حفظ شود تا اگر مشکل رخ داد، امکان بازگرداندن مسیر وجود داشته باشد. انتقال کامل از یک سیستم به سیستم دیگر و به‌روزرسانی خودکار بدون دخالت هنوز آزمایش نشده است.
 
-    powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\Install.ps1 -Action Verify -Destination "C:\Didban-2026.12.20.2"
-    powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\Install.ps1 -Action Backup -Destination "C:\Didban-2026.12.20.2" -BackupPath "D:\Private\queue-copy.sqlite3"
-    powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\Install.ps1 -Action Uninstall -Destination "C:\Didban-2026.12.20.2"
+    powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\Install.ps1 -Action Verify -Destination "C:\Didban-2026.12.20.3"
+    powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\Install.ps1 -Action Backup -Destination "C:\Didban-2026.12.20.3" -BackupPath "D:\Private\queue-copy.sqlite3"
+    powershell.exe -NoProfile -ExecutionPolicy RemoteSigned -File .\Install.ps1 -Action Uninstall -Destination "C:\Didban-2026.12.20.3"
 
 Uninstall زمان‌بندی‌های متعلق به همان نصب را غیرفعال می‌کند و اطلاعات را حفظ می‌کند. توقف فرایندهای در حال اجرا و حذف کد باید در پنجره نگهداری انجام شود.
 
