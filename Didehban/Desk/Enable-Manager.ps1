@@ -1,7 +1,8 @@
-﻿$ErrorActionPreference = 'Stop'
+$ErrorActionPreference = 'Stop'
 $root = $PSScriptRoot
 $script = (Resolve-Path -LiteralPath (Join-Path $root 'supervisor.py')).Path
-$python = (Get-Command pythonw.exe -ErrorAction Stop).Source
+$bundled = Join-Path (Split-Path -Parent $root) 'Runtime/pythonw.exe'
+$python = if (Test-Path -LiteralPath $bundled -PathType Leaf) { $bundled } else { (Get-Command pythonw.exe -ErrorAction Stop).Source }
 $taskName = 'Didban-Manager'
 $arg = '-B "' + $script + '" --review'
 $action = New-ScheduledTaskAction -Execute $python -Argument $arg -WorkingDirectory $root

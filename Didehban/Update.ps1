@@ -4,7 +4,7 @@ $ErrorActionPreference='Stop'
 # Install into a versioned directory, never modify the prior live installation.
 & (Join-Path $PSScriptRoot 'Install.ps1') -Destination $Destination
 if($PrivateArchive){
-    $python=(Get-Command python.exe -ErrorAction Stop).Source
+    $python=Join-Path $Destination 'Runtime/python.exe'
     & $python -B -X utf8 (Join-Path $PSScriptRoot 'Migrate.py') --archive $PrivateArchive --destination $Destination
     if($LASTEXITCODE -ne 0){throw 'Private snapshot migration failed; the prior installation is intact.'}
 }

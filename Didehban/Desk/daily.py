@@ -24,7 +24,7 @@ def init():
   CREATE TABLE IF NOT EXISTS kv(k TEXT PRIMARY KEY,v TEXT);
   CREATE TABLE IF NOT EXISTS decisions(d TEXT,id TEXT,stage TEXT,PRIMARY KEY(d,id));
   CREATE TABLE IF NOT EXISTS posts(d TEXT,id TEXT,network TEXT,state TEXT,created INTEGER,details TEXT,PRIMARY KEY(d,id,network));''')
-  for d,v in BASE.items():c.execute('INSERT OR IGNORE INTO projects(d,label,active,created,due,rivals) VALUES(?,?,1,?,0,?)',(d,v['name'],now(),enc(competitors(d))))
+  for d,v in BASE.items():c.execute('INSERT OR IGNORE INTO projects(d,label,active,created,due,rivals) VALUES(?,?,0,?,0,?)',(d,v['name'],now(),enc(competitors(d))))
 def read(k,default=None):
  with db() as c:r=c.execute('SELECT v FROM kv WHERE k=?',(k,)).fetchone()
  return json.loads(r[0]) if r else default

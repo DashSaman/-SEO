@@ -91,10 +91,21 @@ def period(c,d,start,end):
  rows=[json.loads(r[0])for r in c.execute('SELECT e.record FROM entries e JOIN closed c USING(site,day) WHERE site=? AND day BETWEEN ? AND ?',(d,start,end))]
  ready=len(closed)==expected and expected>0
  return dict(start=start,end=end,closed=len(closed),expected=expected,totals=totals(rows)if ready else None,channels={ch:totals([r for r in rows if r['channel']==ch])for ch in CHANNELS}if ready else {})
+def customer_goal(c,today):
+ end=min(today-dt.timedelta(days=1),START+dt.timedelta(days=29))
+ expected=max(0,(end-START).days+1)
+ by_site={}
+ for site in SITES:
+  rows=[r[0]for r in c.execute("SELECT e.record FROM entries e JOIN closed c USING(site,day) WHERE site=? AND day BETWEEN ? AND ?",(site,str(START),str(end)))]
+  closed=c.execute("SELECT count(*) FROM closed WHERE site=? AND day BETWEEN ? AND ?",(site,str(START),str(end))).fetchone()[0]
+  by_site[site]=dict(verifiedDays=closed,expectedDays=expected,customers=sum(json.loads(r)["customers"]for r in rows)if closed else None)
+ known=[x["customers"]for x in by_site.values()if x["customers"]is not None]
+ return dict(target=5,windowStart=str(START),windowEnd=str(START+dt.timedelta(days=29)),through=str(end)if expected else None,
+             verifiedSubtotal=sum(known)if known else None,coverageComplete=expected>0 and all(x["verifiedDays"]==expected for x in by_site.values()),sites=by_site)
 def review(c,d,today):
  elapsed=(today-START).days;end=today-dt.timedelta(days=1)
  offset=elapsed//7*7
- out=dict(week=None,focus=None,combined=None)
+ out=dict(week=None,focus=None,combined=None,customerGoal=customer_goal(c,today))
  if offset:
   last=START+dt.timedelta(days=offset-1)
   wk=period(c,d,str(last-dt.timedelta(days=6)),str(last));out['week']=wk
@@ -205,13 +216,20 @@ def build(c,d,t,pl,lib,window):
  z=f['yesterday'];tot=z and z['totals']
  if tot:q.append('دیروز • درخواست {inquiries}، واجد شرایط {qualified}، مشاوره {consults}، پیشنهاد {offers}، قرارداد {contracts}، مشتری {customers}، وصول {receipts:,} و ماندهٔ نقدی {balance:,} تومان'.format(**tot))
  else:q.append('سرنخ معتبر، مشتری، وصول و سود دیروز نامشخص است. کانال‌های واردشده امروز '+str(f['entered'])+' از ۶.')
+ goal=week['customerGoal']
+ if goal['verifiedSubtotal'] is None:
+  q.append('هدف ۳۰ روزه هر دو برند • ۵ مشتری واقعی؛ شمار مشتری مستند هنوز نامشخص است.')
+ else:
+  coverage=sum(x['verifiedDays']for x in goal['sites'].values())
+  expected=sum(x['expectedDays']for x in goal['sites'].values())
+  q.append('هدف ۳۰ روزه هر دو برند • '+str(goal['verifiedSubtotal'])+' مشتری ثبت‌شده در روزهای تأییدشده از هدف ۵؛ پوشش '+str(coverage)+' از '+str(expected)+' روز-برند. جمع بر پایه شمارش دفتر فروش است و تکرار بین برندها باید کنترل شود.')
  if week['combined']:
   x=week['combined'];q.append('هر دو برند تا '+x['through']+' • ماندهٔ نقدی پس از کسر اشتراک '+format(x['net'],',')+' تومان • نسبت به هزینهٔ واقعی '+str(x['multipleAfterCost'])+' برابر. انتساب علت نیازمند بررسی است.')
  else:q.append('بازده اشتراک هنوز قابل محاسبه نیست. برای محاسبه، روزهای بستهٔ هر دو برند و رسید اشتراک لازم است.')
  if week['focus']:q.append('اولویت این هفته با توجه به ماندهٔ نقدی و قراردادها • '+week['focus'])
  else:q.append('اولویت براساس قصد خرید است. برای جابه‌جایی منابع شواهد کافی نداریم.')
  q+=['اقدام محلی امروز • مقایسهٔ جست‌وجو، رقبا و مسیر فروش و انتخاب پیش‌نویس '+current['path'],current['question'],current['sample'],'گام امروز • '+current['action'],'فردا • '+tomorrow['action']+' '+tomorrow['path']]
- return dict(day=str(today),at=iso(t),site=d,dayNumber=n,skills=data,requestWindows=[traffic_y,today_v],diff=drift,aiCitations=None,googleFeatures=features,opportunities=opps,brief=current,tomorrow=tomorrow,lines=q,release='blocked')
+ return dict(day=str(today),at=iso(t),site=d,dayNumber=n,customerGoal=goal,skills=data,requestWindows=[traffic_y,today_v],diff=drift,aiCitations=None,googleFeatures=features,opportunities=opps,brief=current,tomorrow=tomorrow,lines=q,release='blocked')
 def claim(c,k,d,t):
  c.execute('BEGIN IMMEDIATE')
  if c.execute('SELECT 1 FROM pause WHERE site=?',(d,)).fetchone():return

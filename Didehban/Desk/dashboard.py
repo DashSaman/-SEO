@@ -17,11 +17,11 @@ def rpc(x):
  row=project(d)
  if op=='get':return lookup(d)
  if op=='execution':
-  import execution
+  import execution,autopilot
   tasks=[t for t in execution.worklist() if t['site'] in (d,'shared')]
   counts={state:sum(t['state']==state for t in tasks) for state in execution.STATES}
   info=execution.summary()
-  return dict(tasks=tasks,counts=counts,at=info['at'],integrity=info['integrity'])
+  return dict(tasks=tasks,counts=counts,at=info['at'],integrity=info['integrity'],localActions=autopilot.status(d))
  if op=='catalog':return dict(system=read('review-status',{}) if d in ORIG else {},manager=read('review:'+d,{}),roadmap=read('roadmap:'+d,{}),audit=read('catalog:'+d,{}),failure=read('catalog-error:'+d,{}),maintenance=read('maintenance',{}))
  if op in ('agentJob','agentList'):
   import agent_jobs as jobs

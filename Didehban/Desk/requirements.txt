@@ -1,4 +1,4 @@
-# Windows Python 3.12. Public monitoring and the dashboard use stdlib + the bundled, pinned Protego wheel.
+# Windows core package: embedded Python 3.13.17. Existing live installation may use Python 3.12. Public monitoring and the dashboard use stdlib + the bundled, pinned Protego wheel.
 # Required for the Telegram and optional Upload-Post adapters.
 lxml==6.1.3
 requests==2.34.2

@@ -315,9 +315,14 @@ async function execution(){
  if(view!=='execution'||chosen!==site)return;
  const meta=card(container,'وضعیت صف');
  const labels={DONE:'تأییدشده',READY:'آماده',WAITING:'در انتظار',BLOCKED:'متوقف',PARTIAL:'ناقص',BROKEN:'خطا',UNKNOWN:'نامعلوم'};
- let group=row(meta,'grid');
+ let group=row(meta,'cards queue-metrics');
  for(const k of ['DONE','READY','WAITING','BLOCKED','PARTIAL','BROKEN'])metric(group,'work',labels[k],data.counts[k]||0,'کار در این فضای کاری');
  small(meta,'آخرین گزارش '+date(data.at)+' • اتصال خارجی Marketing احراز نشده است.');
+ const local=card(container,'بررسی‌های خودکار محلی');
+ const auto=data.localActions||{counts:{},recent:[]};
+ let autoStats=row(local,'cards queue-metrics');
+ for(const [key,label] of [['done','بررسی ثبت‌شده'],['retry','در نوبت تکرار'],['dead','متوقف پس از خطا']])metric(autoStats,'work',label,auto.counts[key]||0,'فقط شواهد محلی');
+ for(const entry of auto.recent){let r=row(local,'item');el(r,'b',entry.task);el(r,'p',entry.reason);small(r,entry.next);urlCell(r,entry.url);}
  const tasks=card(container,'اقدامات');
  const filter=el(tasks,'select');filter.setAttribute('aria-label','وضعیت کار');
  for(const [key,label] of [['all','تمام وضعیت‌ها'],...Object.entries(labels)])filter.add(new Option(label,key));

@@ -1,9 +1,10 @@
 """One private application copy with a schema-checked local database, no network bindings."""
 from pathlib import Path
 import tempfile,hashlib,sqlite3,json,io,zipfile,sys,re
+from contextlib import closing
 import daily,desk
 from readable import render
-FILES='execution.py growth30.py growth_check.py growth_counts.py growth_signals.py growth-plan.json growth-skills.lock growth-os/skills/conversion-review/SKILL.md growth-os/skills/search-evidence/SKILL.md growth-os/skills/policy-review/SKILL.md growth-os/skills/competitor-diff/SKILL.md growth-os/skills/weekly-allocation/SKILL.md impact48.py progress.py supervisor.py Enable-Manager.ps1 editorial.py catalog.py maintenance.py Enable-Catalog.ps1 persiantools-6.3.0-py3-none-any.whl rivals-fa.json portal.py Enable-Panel.ps1 agent_jobs.py specialists.py Enable-Agents.ps1 Start.pyw Install.pyw Enable-Daily.ps1 Enable-Telegram.ps1 messenger.py telegram_text.py dashboard.py compare.py daily.py desk.py learning.py machine.py n8n_local.py publishing.py public_web.py readable.py sources.py portable.py index.html hub.html Guide.html hub.css desk.css hub.js desk.js daily-workflow.json baseline.json stopwords-fa.json third-party.json vazirmatn.woff2 OFL-Vazirmatn.txt LICENSE-stopwords.txt requirements.txt'.split()
+FILES='autopilot.py execution.py growth30.py growth_check.py growth_counts.py growth_signals.py growth-plan.json growth-skills.lock growth-os/skills/conversion-review/SKILL.md growth-os/skills/search-evidence/SKILL.md growth-os/skills/policy-review/SKILL.md growth-os/skills/competitor-diff/SKILL.md growth-os/skills/weekly-allocation/SKILL.md impact48.py progress.py supervisor.py Enable-Manager.ps1 editorial.py catalog.py maintenance.py Enable-Catalog.ps1 persiantools-6.3.0-py3-none-any.whl rivals-fa.json portal.py Enable-Panel.ps1 agent_jobs.py specialists.py Enable-Agents.ps1 Start.pyw Install.pyw Enable-Daily.ps1 Enable-Telegram.ps1 messenger.py telegram_text.py dashboard.py compare.py daily.py desk.py learning.py machine.py n8n_local.py publishing.py public_web.py readable.py sources.py portable.py index.html hub.html Guide.html hub.css desk.css hub.js desk.js daily-workflow.json baseline.json stopwords-fa.json third-party.json vazirmatn.woff2 OFL-Vazirmatn.txt LICENSE-stopwords.txt requirements.txt'.split()
 def bundle():
  buf=io.BytesIO();hashes={};total=0
  with tempfile.TemporaryDirectory() as root:
@@ -27,7 +28,27 @@ def bundle():
     put(name,(daily.HOME.parent/name).read_bytes())
    import execution
    if (execution.DATA/'queue.sqlite3').is_file():
-    queue=scratch/'execution.sqlite3';execution.snapshot(queue);put('Desk/Data/Execution/queue.sqlite3',queue.read_bytes())
+    queue=scratch/'execution.sqlite3';execution.snapshot(queue)
+    with closing(sqlite3.connect(queue)) as cp:
+     with cp:
+      if cp.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='local_action'").fetchone():
+       cp.execute("UPDATE local_action SET state='retry',owner='',due=0 WHERE state='working'")
+     assert cp.execute("PRAGMA integrity_check").fetchone()[0]=='ok'
+    put('Desk/Data/Execution/queue.sqlite3',queue.read_bytes())
+   import growth30
+   ledger_source=growth30.DIR/'ledger.sqlite3'
+   if ledger_source.is_file():
+    ledger=scratch/'growth30-ledger.sqlite3'
+    with growth30.db() as live:
+     with closing(sqlite3.connect(ledger)) as cp:
+      live.backup(cp)
+      with cp:
+       cp.execute("UPDATE jobs SET state='error',error='PausedForTransfer' WHERE state='working'")
+       cp.execute("UPDATE jobs SET owner=''")
+       cp.executemany("INSERT OR IGNORE INTO pause VALUES(?)",[(d,) for d in growth30.SITES])
+      assert cp.execute("PRAGMA integrity_check").fetchone()[0]=='ok'
+      cp.execute("PRAGMA journal_mode=DELETE")
+    put('Desk/Data/Growth30/ledger.sqlite3',ledger.read_bytes())
    put('Desk/Data/daily.sqlite3',source.read_bytes());put('Desk/Data/local.sqlite3',local.read_bytes())
    db=sqlite3.connect(source.as_uri()+'?mode=ro',uri=True)
    try:

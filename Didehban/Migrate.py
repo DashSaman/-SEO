@@ -8,6 +8,7 @@ ALLOWED={
     "Desk/Data/daily.sqlite3",
     "Desk/Data/local.sqlite3",
     "Desk/Data/Execution/queue.sqlite3",
+    "Desk/Data/Growth30/ledger.sqlite3",
 }
 LIMIT=128_000_000
 
@@ -22,7 +23,17 @@ def validate(path,name):
         elif name.endswith("/local.sqlite3"):
             state=json.loads(db.execute("select value from state where key='main'").fetchone()[0])
             if state.get("mode")!="paused":raise ValueError("local state must be paused")
-        elif not {"tasks","history"}<=tables:raise ValueError("queue schema")
+        elif name.endswith("/Growth30/ledger.sqlite3"):
+            required={"jobs","entries","closed","expense","pause","reports","history","policy"}
+            if not required<=tables:raise ValueError("ledger schema")
+            if db.execute("SELECT COUNT(*) FROM jobs WHERE state='working' OR owner<>''").fetchone()[0]:
+                raise ValueError("active ledger leases")
+            if not {"mytel.one","tehnet.ir"}<={r[0] for r in db.execute("SELECT site FROM pause")}:
+                raise ValueError("ledger must be paused")
+        else:
+            if not {"tasks","history"}<=tables:raise ValueError("queue schema")
+            if "local_action" in tables and db.execute("SELECT COUNT(*) FROM local_action WHERE state='working' OR owner<>''").fetchone()[0]:
+                raise ValueError("active queue leases")
 
 def migrate(archive,destination):
     destination=Path(destination).resolve()

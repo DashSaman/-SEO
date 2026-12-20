@@ -1,7 +1,8 @@
 $ErrorActionPreference = 'Stop'
 $root = $PSScriptRoot
 $script = (Resolve-Path -LiteralPath (Join-Path $root 'messenger.py')).Path
-$python = (Get-Command pythonw.exe -ErrorAction Stop).Source
+$bundled = Join-Path (Split-Path -Parent $root) 'Runtime/pythonw.exe'
+$python = if (Test-Path -LiteralPath $bundled -PathType Leaf) { $bundled } else { (Get-Command pythonw.exe -ErrorAction Stop).Source }
 $taskName = 'Didban-Telegram'
 $arg = '-B "' + $script + '"'
 $action = New-ScheduledTaskAction -Execute $python -Argument $arg -WorkingDirectory $root

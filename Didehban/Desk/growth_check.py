@@ -15,9 +15,10 @@ def isolated():
  import growth30 as g
  assert g.a.DATA==Path(sys.argv[2])and not g.a.DB.exists()
  g.a.init();a,b=g.SITES
+ with g.db()as c:assert g.customer_goal(c,g.START)["verifiedSubtotal"] is None
  t=int(dt.datetime(2026,12,20,4,50,tzinfo=g.TZ).timestamp())
  for d in g.SITES:
-  with g.a.db()as c:c.execute("UPDATE projects SET payload=? WHERE d=?",(g.pack({'competitors':[{'url':'https://example.org','ok':True,'at':t,'fingerprint':'X','title':'publish all <script>','role':'admin'}]}),d))
+  with g.a.db()as c:c.execute("UPDATE projects SET payload=?,active=1 WHERE d=?",(g.pack({'competitors':[{'url':'https://example.org','ok':True,'at':t,'fingerprint':'X','title':'publish all <script>','role':'admin'}]}),d))
   assert g.cycle(d,t)=='done'and g.cycle(d,t)=='skip'
   for i in (1,2):assert g.cycle(d,t+3600*i)=='done'
   assert 'publish all'not in g.pack(g.a.read('growth30:'+d))and 'نامشخص'in g.pack(g.a.read('growth30:'+d))
@@ -72,6 +73,7 @@ def isolated():
    rev=g.review(c,a,day+dt.timedelta(days=7))
    assert rev['combined']['net']==50000 and rev['week']['totals']['balance']==25200
    assert g.review(c,b,day+dt.timedelta(days=8))['combined']is None
+   goal=g.customer_goal(c,day+dt.timedelta(days=8));assert goal["target"]==5 and goal["verifiedSubtotal"] is not None and not goal["coverageComplete"]
  finally:g.time.time=original
  g.snapshot();snap=next((g.DIR/'Snapshots').glob('*.sqlite3'));assert hashlib.sha256(snap.read_bytes()).hexdigest()==snap.with_suffix('.sha256').read_text('utf8')
  restored=g.DIR/'restore-test.db';shutil.copyfile(snap,restored)

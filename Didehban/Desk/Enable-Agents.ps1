@@ -1,7 +1,8 @@
-﻿$ErrorActionPreference = 'Stop'
+$ErrorActionPreference = 'Stop'
 $root = $PSScriptRoot
 $script = (Resolve-Path -LiteralPath (Join-Path $root 'agent_jobs.py')).Path
-$python = (Get-Command pythonw.exe -ErrorAction Stop).Source
+$bundled = Join-Path (Split-Path -Parent $root) 'Runtime/pythonw.exe'
+$python = if (Test-Path -LiteralPath $bundled -PathType Leaf) { $bundled } else { (Get-Command pythonw.exe -ErrorAction Stop).Source }
 $taskName = 'Didban-Agents'
 $arg = '-B "' + $script + '" --drain'
 $action = New-ScheduledTaskAction -Execute $python -Argument $arg -WorkingDirectory $root

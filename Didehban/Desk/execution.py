@@ -190,7 +190,9 @@ def summary():
         changes=c.execute("SELECT count(*) FROM history").fetchone()[0]
         briefs=c.execute("SELECT count(*) FROM briefs").fetchone()[0]
         check=c.execute("PRAGMA quick_check").fetchone()[0]
-    return dict(schema=SCHEMA,at=stamp(),tasks=len(items),counts=counts,eligible=sum(t["eligible"] for t in items),acceptancePercent=round(100*counts["DONE"]/max(1,len(items)),1),campaigns=campaigns,testEvents=events,briefs=briefs,history=changes,integrity=check,marketingExternal="BLOCKED",paidCalls=0)
+    import autopilot
+    local=autopilot.status(details=False)["counts"]
+    return dict(localActions=local,schema=SCHEMA,at=stamp(),tasks=len(items),counts=counts,eligible=sum(t["eligible"] for t in items),acceptancePercent=round(100*counts["DONE"]/max(1,len(items)),1),campaigns=campaigns,testEvents=events,briefs=briefs,history=changes,integrity=check,marketingExternal="BLOCKED",paidCalls=0)
 
 def snapshot(destination):
     """Verified private SQLite backup. The destination must be a new local file."""
@@ -295,10 +297,12 @@ def report():
 def review_cycle():
     """Called by the existing two-hour supervisor. Never triggers an additional crawler."""
     import daily
-    for d in daily.directory():
-        if d["active"]:
-            refresh_suggestions(d["d"],daily.read("roadmap:"+d["d"],{}))
-            daily_brief(d["d"])
+    active=[d["d"] for d in daily.directory() if d["active"]]
+    for site in active:
+        refresh_suggestions(site,daily.read("roadmap:"+site,{}))
+        daily_brief(site)
+    import autopilot
+    autopilot.cycle(active)
     return report()
 
 def main():
