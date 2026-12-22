@@ -195,3 +195,7 @@ Do not write `PROJECT STATUS: 100% COMPLETE` unless all requested files exist, e
 ## 2026-10-31 — Scoped publication hygiene workstream
 
 Added `docs/public-repository-evidence.md`, GH-PRIVACY-20261031 source synthesis, tracked-file publication guard/policy/tests and static dashboard navigation. Existing research workstreams remain active/queued as recorded above. Baseline remains71%; no recalculated global completion or ranking/AI-visibility gain is claimed. No private site data, metrics or operational IPs were transferred. Current-tree guard/test verification is separate from history/remote PR-cache purge. Next: review this branch, then continue prior open-source/SERP workstreams without overwriting their ownership.
+
+## 2026-12-22 — Product-release identity gate (docs branch)
+
+Added [release identity verification](docs/2026-12-22-product-release-identity.fa.md) after one public discrepancy and nine passing synthetic decision checks. No application deployment or product-availability claim; no traffic estimate or global completion percentage updated.
