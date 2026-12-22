@@ -233,3 +233,7 @@ Avoid parallel writes to `SOURCES.md`, `PROGRESS.md` or `HANDOFF.md`. Always re-
 ## 2026-10-31 — Scoped publication hygiene workstream
 
 Added `docs/public-repository-evidence.md`, GH-PRIVACY-20261031 source synthesis, tracked-file publication guard/policy/tests and static dashboard navigation. Existing research workstreams remain active/queued as recorded above. Baseline remains71%; no recalculated global completion or ranking/AI-visibility gain is claimed. No private site data, metrics or operational IPs were transferred. Current-tree guard/test verification is separate from history/remote PR-cache purge. Next: review this branch, then continue prior open-source/SERP workstreams without overwriting their ownership.
+
+## 2026-12-22 — Bounded product-release evidence handoff (docs branch)
+
+Completed the [software/release identity check](docs/2026-12-22-product-release-identity.fa.md) at a96c7467ded8 and recorded three source rows. When a similar public repository tag conflicts with a product-page version, the next task is to verify the exact entity and channel; hold both version lines unchanged unless evidence establishes the match. Do not replay a branch, amend an existing workstream, or treat synthetic checks as a site deployment.
