@@ -1,4 +1,10 @@
-## CURRENT —2026-11-04 both Lab tools live; source/recording evidence separate
+## CURRENT — 2026-12-22 · Cross-industry search research and measurement
+
+[Persian guide](docs/research-20d/README.md) · [Source index](docs/research-20d/sources.md) · [Unmeasured outcomes](docs/research-20d/gaps.md).
+
+The new independent public-web sample covers 48 queries in 16 areas and 480 result records. It contains 433 distinct URL fingerprints and 259 hosts. 41 selected fetches returned usable text and seven are snippet-only. Separate paired case studies, a 20-day experiment, 20 site types, technical QA, platform-specific controls and offline Search Console triage live under docs/research-20d plus tools/seo_opportunities.py and tests. The dashboard now has 21 destinations. Previous weighted baseline stays at 71%. This scoped research does not close the overall validation backlog or certify deployment, rank, revenue or AI outcomes.
+
+## HISTORICAL CHECKPOINT —2026-11-04 both Lab tools live; source/recording evidence separate
 
 The prior manual-model staging checkpoint is followed by actual qualified TehNet PR81/83 publication and immutable PR84 receipts: independent triage live257, routing live213 and post-routing triage regression257, zero submissions. Three new measured rows distinguish live delivery and the later redacted caption-text pass from staging, actual audiovisual approval, new recordings and customer/SEO outcomes. Existing intake/media references and the same dashboard destinations were updated; do not replay accepted publishers.
 

@@ -1,0 +1,2366 @@
+{
+ "date": "2026-12-22",
+ "batch": 2,
+ "source": "OBSERVED-WEB-SEARCH",
+ "device": null,
+ "geolocation": null,
+ "ordering": "alphabetical; not a rank",
+ "result_fields": [
+  "hostname_without_www",
+  "first_16_hex_of_sha256_url_without_fragment"
+ ],
+ "data": [
+  {
+   "id": "Q01",
+   "market": "فروشگاه",
+   "query": "خرید کفش پیاده روی زنانه سایز ۳۸",
+   "sample": "https://humttocenter.com/product/%DA%A9%D9%81%D8%B4-%D9%BE%DB%8C%D8%A7%D8%AF%D9%87-%D8%B1%D9%88%DB%8C-%D8%B2%D9%86%D8%A7%D9%86%D9%87-%D9%85%D8%AF%D9%84-humtto-360731b-2/",
+   "sample_read": "snippet",
+   "results": [
+    [
+     "humttocenter.com",
+     "0e0b2f77f3248cdd"
+    ],
+    [
+     "humttocenter.com",
+     "2fa84a5eb501a4c4"
+    ],
+    [
+     "humttocenter.com",
+     "5acfdd548c60aa07"
+    ],
+    [
+     "humttocenter.com",
+     "5b5e82354d5e9214"
+    ],
+    [
+     "humttocenter.com",
+     "7a00b8410fa91400"
+    ],
+    [
+     "humttocenter.com",
+     "9203e61c3338e0e6"
+    ],
+    [
+     "humttocenter.com",
+     "bef6f36e65128e14"
+    ],
+    [
+     "humttocenter.com",
+     "d4cfcff4333542ba"
+    ],
+    [
+     "humttocenter.com",
+     "d8df2faff12aa737"
+    ],
+    [
+     "humttocenter.com",
+     "de32bd9da8b258c5"
+    ]
+   ]
+  },
+  {
+   "id": "Q02",
+   "market": "فروشگاه",
+   "query": "راهنمای انتخاب سایز کفش پیاده روی زنانه",
+   "sample": "https://humttocenter.com/step-by-step-guide-to-choosing-the-right-size-of-humtto-womens-walking-shoes/",
+   "sample_read": "open",
+   "results": [
+    [
+     "humttocenter.com",
+     "00f8a5deef06c4f1"
+    ],
+    [
+     "humttocenter.com",
+     "0f264be4c8dffbb4"
+    ],
+    [
+     "humttocenter.com",
+     "3e52ff5be1520336"
+    ],
+    [
+     "humttocenter.com",
+     "87c5942877736e89"
+    ],
+    [
+     "humttocenter.com",
+     "a1526cb37e8c78d7"
+    ],
+    [
+     "humttocenter.com",
+     "c04366a23b900e59"
+    ],
+    [
+     "lilit.ir",
+     "ab9cd99ea5d7d89d"
+    ],
+    [
+     "monarchshoe.com",
+     "29420f1c68408f8e"
+    ],
+    [
+     "noorafit.com",
+     "0caf5cbb7299857c"
+    ],
+    [
+     "noorafit.com",
+     "4f21327a3008b437"
+    ]
+   ]
+  },
+  {
+   "id": "Q03",
+   "market": "فروشگاه",
+   "query": "تفاوت کفش پیاده روی و دویدن",
+   "sample": "https://mahabadkatoni.com/running-shoes-vs-walking-shoes/",
+   "sample_read": "open",
+   "results": [
+    [
+     "ikaatoni.com",
+     "1441a69de6531340"
+    ],
+    [
+     "katonifarhad.com",
+     "e456756548135144"
+    ],
+    [
+     "katooniksport.com",
+     "200c41ebddf3081e"
+    ],
+    [
+     "ksportshop.ir",
+     "9cf64757956d7810"
+    ],
+    [
+     "lilit.ir",
+     "ab9cd99ea5d7d89d"
+    ],
+    [
+     "mahabadkatoni.com",
+     "329038d105d03138"
+    ],
+    [
+     "noorafit.com",
+     "0caf5cbb7299857c"
+    ],
+    [
+     "rainsportco.com",
+     "28c8e4f9f03b1d67"
+    ],
+    [
+     "salimore.com",
+     "d4b7359bb68ee58f"
+    ],
+    [
+     "varzeshcast.ir",
+     "6aec8f30a6dc5c6e"
+    ]
+   ]
+  },
+  {
+   "id": "Q04",
+   "market": "خدمات محلی",
+   "query": "هزینه سرویس کولر آبی در تهران",
+   "sample": "https://homeservize.com/water-cooler/tehran",
+   "sample_read": "open",
+   "results": [
+    [
+     "barghkaran.com",
+     "ed813862d7f7c51b"
+    ],
+    [
+     "homeservize.com",
+     "0890ccc55052d1fa"
+    ],
+    [
+     "homeservize.com",
+     "6fde39bc0c745870"
+    ],
+    [
+     "m.homeservize.com",
+     "24003967459e66e4"
+    ],
+    [
+     "royalpaintco.com",
+     "310e0763e459e74b"
+    ],
+    [
+     "sanjaghapp.com",
+     "0329652b831250c9"
+    ],
+    [
+     "serviceyar24.com",
+     "105ab6a65ea7f4a1"
+    ],
+    [
+     "serviceyar24.com",
+     "4d2f9a77d6c759f1"
+    ],
+    [
+     "technotamir.net",
+     "77fbf84bc00f117b"
+    ],
+    [
+     "yabiro.com",
+     "ff1336e22dced13b"
+    ]
+   ]
+  },
+  {
+   "id": "Q05",
+   "market": "خدمات محلی",
+   "query": "اجرت تعویض پمپ کولر آبی در تهران",
+   "sample": "https://www.barghkaron.com/Electrical-Installation/water-cooler/-%D8%AA%D8%B9%D9%88%DB%8C%D8%B6-%D9%88-%D9%86%D8%B5%D8%A8-%D9%BE%D9%85%D9%BE-%DA%A9%D9%88%D9%84%D8%B1-%D8%A2%D8%A8%DB%8C?shahr=%D8%AA%D9%87%D8%B1%D8%A7%D9%86",
+   "sample_read": "open",
+   "results": [
+    [
+     "barghkaran.com",
+     "ed813862d7f7c51b"
+    ],
+    [
+     "barghkaron.com",
+     "2c6b9964e5c9876d"
+    ],
+    [
+     "barghkaron.com",
+     "71078e2381278dea"
+    ],
+    [
+     "barghkaron.com",
+     "75033bc803b502d7"
+    ],
+    [
+     "homeservize.com",
+     "417b3ae86453a4a5"
+    ],
+    [
+     "iranservice.org",
+     "2bd143288c597bf5"
+    ],
+    [
+     "jirjirk.com",
+     "542239db2a731e50"
+    ],
+    [
+     "royalpaintco.com",
+     "310e0763e459e74b"
+    ],
+    [
+     "serviceyar24.com",
+     "105ab6a65ea7f4a1"
+    ],
+    [
+     "technotamir.net",
+     "77fbf84bc00f117b"
+    ]
+   ]
+  },
+  {
+   "id": "Q06",
+   "market": "خدمات محلی",
+   "query": "علت کار نکردن پمپ کولر آبی",
+   "sample": "https://royalpaintco.com/articles/%D8%B9%D9%84%D8%AA-%DA%A9%D8%A7%D8%B1-%D9%86%DA%A9%D8%B1%D8%AF%D9%86-%D9%BE%D9%85%D9%BE-%DA%A9%D9%88%D9%84%D8%B1/",
+   "sample_read": "open",
+   "results": [
+    [
+     "azdars.com",
+     "aa5ecaf71c7415f9"
+    ],
+    [
+     "balabkhand.com",
+     "f579841736be27ba"
+    ],
+    [
+     "doornegar.com",
+     "dc075614ae8d452c"
+    ],
+    [
+     "homeservize.com",
+     "408643ac32b2dd71"
+    ],
+    [
+     "homeservize.com",
+     "68429742a0906ad2"
+    ],
+    [
+     "ntalborz.com",
+     "351e629330721175"
+    ],
+    [
+     "royalpaintco.com",
+     "72aea91975a5226a"
+    ],
+    [
+     "shadmag.com",
+     "d9ca6087846ded40"
+    ],
+    [
+     "technotamir.net",
+     "7049114adcaa4ba1"
+    ],
+    [
+     "xco.ir",
+     "4d230f491df4af14"
+    ]
+   ]
+  },
+  {
+   "id": "Q07",
+   "market": "نرم‌افزار",
+   "query": "نرم افزار حسابداری فروشگاهی با دمو رایگان",
+   "sample": "https://chaharbaq.com/learn/accounting-software-training/download/",
+   "sample_read": "open",
+   "results": [
+    [
+     "almas-novin-iran.ir",
+     "a871a7cb7228e8fd"
+    ],
+    [
+     "chaharbaq.com",
+     "6328e11e2c7284bc"
+    ],
+    [
+     "chaharbaq.com",
+     "6dce10ac67e57265"
+    ],
+    [
+     "dekasystem.com",
+     "d12fe61e41955768"
+    ],
+    [
+     "didasood.com",
+     "1ca8c955f5a98abe"
+    ],
+    [
+     "didasood.com",
+     "60aaff550a1ed325"
+    ],
+    [
+     "karen-soft.ir",
+     "14fa399b3604d13e"
+    ],
+    [
+     "mehraccounting.com",
+     "dc9fb2eb78664d66"
+    ],
+    [
+     "razsystem.com",
+     "02da44a6d96f5a6d"
+    ],
+    [
+     "websepidar.com",
+     "5611a810e0ef57f4"
+    ]
+   ]
+  },
+  {
+   "id": "Q08",
+   "market": "نرم‌افزار",
+   "query": "مقایسه نرم افزار حسابداری فروشگاهی",
+   "sample": "https://chalakhesab.ir/blog/best-retail-accounting-software/",
+   "sample_read": "open",
+   "results": [
+    [
+     "abrak.org",
+     "c540ba269131ee23"
+    ],
+    [
+     "chalakhesab.ir",
+     "41187a1abdc16c4e"
+    ],
+    [
+     "chalakhesab.ir",
+     "be4df8e47fa9d95a"
+    ],
+    [
+     "hesabara.com",
+     "712add61da9b0deb"
+    ],
+    [
+     "hesabcenter.com",
+     "4cd6590195bfe931"
+    ],
+    [
+     "hesabcenter.com",
+     "789aef6715f0703a"
+    ],
+    [
+     "jobvision.vibematchup.com",
+     "5cccc8494f5f3aff"
+    ],
+    [
+     "kavoshacc.com",
+     "9844dda82c753876"
+    ],
+    [
+     "purson.ir",
+     "4e240b2e30e8d4f2"
+    ],
+    [
+     "shabdarak.com",
+     "96033ce6cc03948b"
+    ]
+   ]
+  },
+  {
+   "id": "Q09",
+   "market": "نرم‌افزار",
+   "query": "دانلود نرم افزار حسابداری فروشگاهی رایگان",
+   "sample": "https://chalakhesab.ir/free-store-accounting-software/",
+   "sample_read": "open",
+   "results": [
+    [
+     "alembagheri.blogfa.com",
+     "a30af48e2d8cd107"
+    ],
+    [
+     "chaharbaq.com",
+     "6dce10ac67e57265"
+    ],
+    [
+     "chalakhesab.ir",
+     "249cd1b2317380d0"
+    ],
+    [
+     "lanternsoft.blogfa.com",
+     "6ec042a190024056"
+    ],
+    [
+     "lanternsoft.blogfa.com",
+     "cad43150bbadd5bc"
+    ],
+    [
+     "lanternsoft.ir",
+     "ca42f7a7a5a16b14"
+    ],
+    [
+     "mehraccounting.com",
+     "dc9fb2eb78664d66"
+    ],
+    [
+     "parmisit.com",
+     "937bd42141e4ada6"
+    ],
+    [
+     "vahoman.com",
+     "3695604c3283dc78"
+    ],
+    [
+     "www2.manager.io",
+     "42a7d3e76aa3ee36"
+    ]
+   ]
+  },
+  {
+   "id": "Q10",
+   "market": "آموزش",
+   "query": "آموزش اکسل از صفر رایگان",
+   "sample": "https://ostadhesab.com/product/%D8%A2%D9%85%D9%88%D8%B2%D8%B4-%D8%A7%DA%A9%D8%B3%D9%84-%D8%B1%D8%A7%DB%8C%DA%AF%D8%A7%D9%86/",
+   "sample_read": "open",
+   "results": [
+    [
+     "ali-noroozi.ir",
+     "0b2be9ac203078bd"
+    ],
+    [
+     "ali-noroozi.ir",
+     "f917eeb60d4a711e"
+    ],
+    [
+     "beporsam.ir",
+     "fca973833d515b74"
+    ],
+    [
+     "excelut.ir",
+     "89629882d1f7844b"
+    ],
+    [
+     "natokhd.com",
+     "daadb5d736dcd46a"
+    ],
+    [
+     "office-learning.ir",
+     "ba8245943bf44704"
+    ],
+    [
+     "ostadhesab.com",
+     "e380dae5d6dffa60"
+    ],
+    [
+     "t.me",
+     "4a5af2705db87e53"
+    ],
+    [
+     "youtube.com",
+     "88c6c4e27af219f9"
+    ],
+    [
+     "youtube.com",
+     "d4de63eb1844271d"
+    ]
+   ]
+  },
+  {
+   "id": "Q11",
+   "market": "آموزش",
+   "query": "دوره آموزش اکسل با مدرک",
+   "sample": "https://amirkabir.in/course/online-excel/",
+   "sample_read": "open",
+   "results": [
+    [
+     "amirkabir.in",
+     "9ab3d5be1068d187"
+    ],
+    [
+     "bornadel.academy",
+     "274a21dd6ea8fc69"
+    ],
+    [
+     "irtvto.com",
+     "d336e332b8e89c8e"
+    ],
+    [
+     "pan-ac.ir",
+     "3727ba1089fc2cda"
+    ],
+    [
+     "paytakhtfanavari.com",
+     "7cdc0fbbd04aa412"
+    ],
+    [
+     "t.me",
+     "5d79c595516fe7cf"
+    ],
+    [
+     "t.me",
+     "812c0a31ce28a596"
+    ],
+    [
+     "t.me",
+     "927d7076255f4c55"
+    ],
+    [
+     "t.me",
+     "ce0b488bccd5babc"
+    ],
+    [
+     "t.me",
+     "ff6a9425306b59bd"
+    ]
+   ]
+  },
+  {
+   "id": "Q12",
+   "market": "آموزش",
+   "query": "آموزش تابع VLOOKUP در اکسل با مثال",
+   "sample": "https://razitvto.ir/tabe-vlookup-dar-excel/",
+   "sample_read": "snippet",
+   "results": [
+    [
+     "amniatacademy.com",
+     "1a33408d6a3802e3"
+    ],
+    [
+     "exceliran.com",
+     "0ef5c97771d86422"
+    ],
+    [
+     "excelut.ir",
+     "ec3e291b9a79beb2"
+    ],
+    [
+     "hadafeamoozesh.com",
+     "3c77399cb4136a86"
+    ],
+    [
+     "ostadamooz.com",
+     "6ae731920457c94e"
+    ],
+    [
+     "ostadamooz.com",
+     "c3856811822ec93a"
+    ],
+    [
+     "power.2pro.ir",
+     "b55d8327a88c0601"
+    ],
+    [
+     "razitvto.ir",
+     "dbaef4cfa608d805"
+    ],
+    [
+     "youtube.com",
+     "4ccf3c368d1ebb0d"
+    ],
+    [
+     "youtube.com",
+     "a7906ed1f1624fca"
+    ]
+   ]
+  },
+  {
+   "id": "Q13",
+   "market": "صنعت",
+   "query": "خرید پمپ سانتریفیوژ صنعتی",
+   "sample": "https://mahnampump.com/product/%D9%BE%D9%85%D9%BE-%D8%B3%D8%A7%D9%86%D8%AA%D8%B1%DB%8C%D9%81%DB%8C%D9%88%DA%98-%D9%84%D8%A6%D9%88-9-2-%DA%A9%DB%8C%D9%84%D9%88%D9%88%D8%A7%D8%AA-%D9%84%D8%A6%D9%88-xst-40-250-92/",
+   "sample_read": "open",
+   "results": [
+    [
+     "abadiesel.com",
+     "b0954abaeca3a003"
+    ],
+    [
+     "deposanati.com",
+     "11548e22fd8d0488"
+    ],
+    [
+     "deposanati.com",
+     "935e27ae86d32862"
+    ],
+    [
+     "divarsanati.com",
+     "531c55e234f6a958"
+    ],
+    [
+     "divarsanati.com",
+     "94f95b3bfa14ea0d"
+    ],
+    [
+     "divarsanati.com",
+     "f908c0d5c358a5b8"
+    ],
+    [
+     "mahnampump.com",
+     "676b40ba9065bf4b"
+    ],
+    [
+     "orinmakhzan.com",
+     "5233f75de7d4b9af"
+    ],
+    [
+     "payagostaresh.co",
+     "4a3a797d92e5abb3"
+    ],
+    [
+     "payagostaresh.co",
+     "c87f8058ebdbced7"
+    ]
+   ]
+  },
+  {
+   "id": "Q14",
+   "market": "صنعت",
+   "query": "نحوه انتخاب پمپ سانتریفیوژ بر اساس دبی و هد",
+   "sample": "https://compressoronline.ir/%D8%A7%D9%86%D8%AA%D8%AE%D8%A7%D8%A8-%D9%BE%D9%85%D9%BE-%D8%B5%D9%86%D8%B9%D8%AA%DB%8C/",
+   "sample_read": "open",
+   "results": [
+    [
+     "abadiesel.com",
+     "690fc974e9f08753"
+    ],
+    [
+     "adli-steel.ir",
+     "1d3744daaed35501"
+    ],
+    [
+     "cargeek.live",
+     "66b5515037b81a9b"
+    ],
+    [
+     "cargeek.live",
+     "66b5515037b81a9b"
+    ],
+    [
+     "compressoronline.ir",
+     "e1dfffc825689fa2"
+    ],
+    [
+     "iranjaheshbf.com",
+     "7942e51616c2a613"
+    ],
+    [
+     "petropendar.com",
+     "5edc2a2644f150f5"
+    ],
+    [
+     "psanaat.com",
+     "be130c2fb80f2c9a"
+    ],
+    [
+     "saw-co.ir",
+     "600055349875c3e1"
+    ],
+    [
+     "tgc-co.com",
+     "6745468184baaf0b"
+    ]
+   ]
+  },
+  {
+   "id": "Q15",
+   "market": "صنعت",
+   "query": "منحنی عملکرد پمپ سانتریفیوژ pdf",
+   "sample": "https://centrifugalpump.blogfa.com/post/62",
+   "sample_read": "open",
+   "results": [
+    [
+     "cargeek.live",
+     "66b5515037b81a9b"
+    ],
+    [
+     "centrifugalpump.blogfa.com",
+     "2ad7c11a07fbeb7d"
+    ],
+    [
+     "elmnet.ir",
+     "b47ce6a236147612"
+    ],
+    [
+     "mbe.bz",
+     "46b65fe2c59712ad"
+    ],
+    [
+     "palood.org",
+     "1a6c174cf0e75f4a"
+    ],
+    [
+     "saw-co.ir",
+     "600055349875c3e1"
+    ],
+    [
+     "scribd.com",
+     "4123a00f7c29ac2f"
+    ],
+    [
+     "scribd.com",
+     "5737f29491296885"
+    ],
+    [
+     "t.me",
+     "e382b47c2854d43d"
+    ],
+    [
+     "weldinghomeiran.blogfa.com",
+     "7b23d3390256d8ef"
+    ]
+   ]
+  },
+  {
+   "id": "Q16",
+   "market": "رسانه",
+   "query": "تقویم نمایشگاه های تهران ۱۴۰۵",
+   "sample": "https://kabirkarsan.com/exhibition-calendar/",
+   "sample_read": "open",
+   "results": [
+    [
+     "digifair.ir",
+     "0d71627970e5f78c"
+    ],
+    [
+     "digifair.ir",
+     "77ca80b48cdfdb1a"
+    ],
+    [
+     "expo-hub.ir",
+     "7a6411a037191507"
+    ],
+    [
+     "hesehaftom.com",
+     "20bc5da3f680bfdb"
+    ],
+    [
+     "irangaah.ir",
+     "20180054655b2426"
+    ],
+    [
+     "kabirkarsan.com",
+     "1b55d118742bf63a"
+    ],
+    [
+     "karennaghsh.com",
+     "588087081f8cedaa"
+    ],
+    [
+     "majlesarafair.com",
+     "93e508f23e86ba8a"
+    ],
+    [
+     "raadisfair.com",
+     "9849ecceab85eb93"
+    ],
+    [
+     "tavanpm.com",
+     "349b7e99ccc9650e"
+    ]
+   ]
+  },
+  {
+   "id": "Q17",
+   "market": "رسانه",
+   "query": "لیست نمایشگاه های تهران در سال ۱۴۰۵",
+   "sample": "https://kabirkarsan.com/exhibition-calendar/",
+   "sample_read": "open",
+   "results": [
+    [
+     "afandak.net",
+     "1e2bb9151479e74a"
+    ],
+    [
+     "digifair.ir",
+     "0d71627970e5f78c"
+    ],
+    [
+     "digifair.ir",
+     "77ca80b48cdfdb1a"
+    ],
+    [
+     "ghorfesaz.ir",
+     "0145370297bc785f"
+    ],
+    [
+     "hesehaftom.com",
+     "20bc5da3f680bfdb"
+    ],
+    [
+     "irangaah.ir",
+     "20180054655b2426"
+    ],
+    [
+     "kabirkarsan.com",
+     "1b55d118742bf63a"
+    ],
+    [
+     "karennaghsh.com",
+     "588087081f8cedaa"
+    ],
+    [
+     "majlesarafair.com",
+     "93e508f23e86ba8a"
+    ],
+    [
+     "tavanpm.com",
+     "349b7e99ccc9650e"
+    ]
+   ]
+  },
+  {
+   "id": "Q18",
+   "market": "رسانه",
+   "query": "زمان نمایشگاه صنعت برق تهران ۱۴۰۵",
+   "sample": "https://newsmedia.tasnimnews.ir/fa/news/1405/08/09/3736295/%D8%A8%DB%8C%D8%B3%D8%AA-%D9%88%D8%B4%D8%B4%D9%85%DB%8C%D9%86-%D9%86%D9%85%D8%A7%DB%8C%D8%B4%DA%AF%D8%A7%D9%87-%D8%A8%DB%8C%D9%86-%D8%A7%D9%84%D9%85%D9%84%D9%84%DB%8C-%D8%B5%D9%86%D8%B9%D8%AA-%D8%A8%D8%B1%D9%82-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
+   "sample_read": "snippet",
+   "results": [
+    [
+     "dailybulletin.ir",
+     "e82a092dcffd36ad"
+    ],
+    [
+     "exhibitionmakers.com",
+     "67f43174e8a28b65"
+    ],
+    [
+     "expo-hub.ir",
+     "806519a4a44930ba"
+    ],
+    [
+     "expo-hub.ir",
+     "c30102bd80309658"
+    ],
+    [
+     "ggp.ir",
+     "c6a2fecd0b299852"
+    ],
+    [
+     "goftegoyekhabar.ir",
+     "85b57320f0492f82"
+    ],
+    [
+     "jeebnews.com",
+     "90e10c6efcdb8531"
+    ],
+    [
+     "majlesarafair.com",
+     "c951e079b335751d"
+    ],
+    [
+     "newsmedia.tasnimnews.ir",
+     "2bed3947e7644dbb"
+    ],
+    [
+     "pfbindustry.com",
+     "78b87dbce42c8f6f"
+    ]
+   ]
+  },
+  {
+   "id": "Q19",
+   "market": "گردشگری",
+   "query": "هزینه سفر به قشم",
+   "sample": "https://tikhotel.com/blog/qeshm-travel-cost/",
+   "sample_read": "open",
+   "results": [
+    [
+     "anajournal.ir",
+     "b12c4bb9b8f1c9d3"
+    ],
+    [
+     "bhfars.ir",
+     "7b6ca427a6b84525"
+    ],
+    [
+     "biatrip.com",
+     "496e0466f7df39ea"
+    ],
+    [
+     "lastsecond.ir",
+     "d14067ff9c49235a"
+    ],
+    [
+     "nahalgasht.com",
+     "c903826bccf72ca5"
+    ],
+    [
+     "qeshmoff.com",
+     "3dabbbb904546518"
+    ],
+    [
+     "qeshmoff.com",
+     "8eda41875634a781"
+    ],
+    [
+     "royatravel.com",
+     "a1a2441600309bb3"
+    ],
+    [
+     "tikhotel.com",
+     "927098b3c687903e"
+    ],
+    [
+     "tournegar.com",
+     "1ea8b5a7002096a7"
+    ]
+   ]
+  },
+  {
+   "id": "Q20",
+   "market": "گردشگری",
+   "query": "بهترین زمان سفر به قشم",
+   "sample": "https://tikhotel.com/blog/best-time-to-visit-qeshm/",
+   "sample_read": "open",
+   "results": [
+    [
+     "biatrip.com",
+     "496e0466f7df39ea"
+    ],
+    [
+     "blog.flysepehran.com",
+     "aedc36607944983d"
+    ],
+    [
+     "qeshmgeopark.ir",
+     "56127c7d7aba8e12"
+    ],
+    [
+     "qeshmoff.com",
+     "a1193a8a839501f5"
+    ],
+    [
+     "qeshmoff.com",
+     "f85190c5b65fd3b6"
+    ],
+    [
+     "tikhotel.com",
+     "010eb08484ad84a6"
+    ],
+    [
+     "tikhotel.com",
+     "c613b73f50a8299c"
+    ],
+    [
+     "tinasafar.com",
+     "c375a353818d5141"
+    ],
+    [
+     "tournegar.com",
+     "05ea3a3566d79ce1"
+    ],
+    [
+     "tournegar.com",
+     "77c6fdfdbade621f"
+    ]
+   ]
+  },
+  {
+   "id": "Q21",
+   "market": "گردشگری",
+   "query": "برنامه سفر سه روزه به قشم",
+   "sample": "https://qeshmoff.com/blog/%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D9%87-%D8%B3%D9%81%D8%B1-%D8%B3%D9%87-%D8%B1%D9%88%D8%B2%D9%87-%D9%82%D8%B4%D9%85",
+   "sample_read": "open",
+   "results": [
+    [
+     "bahalmag.ir",
+     "324f79beb15adcbc"
+    ],
+    [
+     "chn.ir",
+     "10266e73bd4cdc9c"
+    ],
+    [
+     "ealiya.com",
+     "008afae36f74ff1c"
+    ],
+    [
+     "istanbulcaspiangroup.com",
+     "a5b7ef0f0b5bd94b"
+    ],
+    [
+     "qeshmoff.com",
+     "1256c95b78b8860f"
+    ],
+    [
+     "qeshmoff.com",
+     "3dabbbb904546518"
+    ],
+    [
+     "tournegar.com",
+     "1ea8b5a7002096a7"
+    ],
+    [
+     "tournegar.com",
+     "674ab80ad705fe20"
+    ],
+    [
+     "tournegar.com",
+     "fed0c1ca0b573e6c"
+    ],
+    [
+     "yazdblog.ir",
+     "b7d07eeef3d7dfef"
+    ]
+   ]
+  },
+  {
+   "id": "Q22",
+   "market": "بازارگاه",
+   "query": "خرید دوربین عکاسی دست دوم",
+   "sample": "https://www.didnegar.com/product-category/used/used-camera/",
+   "sample_read": "open",
+   "results": [
+    [
+     "didnegar.com",
+     "567ca41f9ba0ea61"
+    ],
+    [
+     "didnegar.com",
+     "9839d4eea8355e3f"
+    ],
+    [
+     "didnegar.com",
+     "dc8059051189317c"
+    ],
+    [
+     "mahancamera.com",
+     "530f411e013c9f9b"
+    ],
+    [
+     "t.me",
+     "46b39f1c51b749fc"
+    ],
+    [
+     "t.me",
+     "9519c914a3ed3099"
+    ],
+    [
+     "t.me",
+     "b222ca09bff7db66"
+    ],
+    [
+     "t.me",
+     "bdb6220ae496405f"
+    ],
+    [
+     "t.me",
+     "eddefeda073f9528"
+    ],
+    [
+     "telegram.me",
+     "67c76eec77144965"
+    ]
+   ]
+  },
+  {
+   "id": "Q23",
+   "market": "بازارگاه",
+   "query": "فروش دوربین دست دوم به فروشگاه",
+   "sample": "https://tasnimnews.ir/fa/news/1405/09/08/3760651/%D9%BE%D8%A7%D8%B1%D8%B3-%DA%A9%D8%A7%D9%86%D9%86-%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D8%AE%D8%B1%DB%8C%D8%AF%D8%A7%D8%B1-%D8%AF%D9%88%D8%B1%D8%A8%DB%8C%D9%86-%D8%AF%D8%B3%D8%AA-%D8%AF%D9%88%D9%85-%D8%AF%D8%B1-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86",
+   "sample_read": "open",
+   "results": [
+    [
+     "irantoprank.com",
+     "69f444afdd66bff9"
+    ],
+    [
+     "mahancamera.com",
+     "d34de819e7d7de35"
+    ],
+    [
+     "netwebco.ir",
+     "489992ccd7fbe6da"
+    ],
+    [
+     "pixel.ir",
+     "8a2032477077ea48"
+    ],
+    [
+     "pixel.ir",
+     "e3f36cbcc05d07d4"
+    ],
+    [
+     "safirkala.com",
+     "374d40a63c3ad6b6"
+    ],
+    [
+     "safirkala.com",
+     "5c94980c70597b7e"
+    ],
+    [
+     "tasnimnews.ir",
+     "6bdf6f6d5a84e885"
+    ],
+    [
+     "tasnimnews.ir",
+     "ae402f20115858de"
+    ],
+    [
+     "tasnimnews.ir",
+     "f3253769c1c8c67f"
+    ]
+   ]
+  },
+  {
+   "id": "Q24",
+   "market": "بازارگاه",
+   "query": "راهنمای تست دوربین دست دوم موقع خرید",
+   "sample": "https://gadgetnews.net/1201804/used-camera-lens-buying-guide-7-essential-tips/",
+   "sample_read": "open",
+   "results": [
+    [
+     "didnegar.com",
+     "30d44b40dabeb3aa"
+    ],
+    [
+     "didnegar.com",
+     "9839d4eea8355e3f"
+    ],
+    [
+     "didnegar.com",
+     "dc8059051189317c"
+    ],
+    [
+     "gadgetnews.net",
+     "c26990e8edc8a3cd"
+    ],
+    [
+     "mahancamera.com",
+     "530f411e013c9f9b"
+    ],
+    [
+     "netwebco.ir",
+     "489992ccd7fbe6da"
+    ],
+    [
+     "pishkhanak.com",
+     "ad8424a178d94534"
+    ],
+    [
+     "pixel.ir",
+     "9edefb18e0e8bd66"
+    ],
+    [
+     "t.me",
+     "69681ee357ba34d7"
+    ],
+    [
+     "tasnimnews.ir",
+     "6bdf6f6d5a84e885"
+    ]
+   ]
+  },
+  {
+   "id": "Q25",
+   "market": "متن‌باز",
+   "query": "open source appointment scheduling software self hosted",
+   "sample": "https://github.com/alextselegidis/easyappointments/blob/main/README.md",
+   "sample_read": "open",
+   "results": [
+    [
+     "21st.dev",
+     "0bae7a601da7c358"
+    ],
+    [
+     "cgt.octabyte.io",
+     "d9e00d3f85e2cb54"
+    ],
+    [
+     "easyappointments.org",
+     "3bae4d685fa4c1c8"
+    ],
+    [
+     "github.com",
+     "2901ce8496d8b892"
+    ],
+    [
+     "github.com",
+     "2b31b767adedb201"
+    ],
+    [
+     "github.com",
+     "3687836729a03d12"
+    ],
+    [
+     "github.com",
+     "b45b95c00377274a"
+    ],
+    [
+     "github.com",
+     "d50f31f431eeeebc"
+    ],
+    [
+     "github.com",
+     "fa935663206c94fa"
+    ],
+    [
+     "ithub.directory",
+     "817bfb2b53b8b181"
+    ]
+   ]
+  },
+  {
+   "id": "Q26",
+   "market": "متن‌باز",
+   "query": "EasyAppointments installation guide",
+   "sample": "https://easyappointments.org/documentation/installation/",
+   "sample_read": "open",
+   "results": [
+    [
+     "easyappointments.org",
+     "639a3d1c97076429"
+    ],
+    [
+     "easyappointments.org",
+     "7d3ec663770df1f8"
+    ],
+    [
+     "github.com",
+     "349279d33079155f"
+    ],
+    [
+     "github.com",
+     "d50f31f431eeeebc"
+    ],
+    [
+     "github.com",
+     "fe144453c0cd4f2b"
+    ],
+    [
+     "libreselfhosted.com",
+     "2d68170d2c2a5fc5"
+    ],
+    [
+     "magichosting.de",
+     "5a1c46032c3d7aaa"
+    ],
+    [
+     "magichosting.de",
+     "fa4e4745d23d1486"
+    ],
+    [
+     "selfhost.directory",
+     "74ce690ee7362161"
+    ],
+    [
+     "wordpress.org",
+     "b2ed49c934aafdca"
+    ]
+   ]
+  },
+  {
+   "id": "Q27",
+   "market": "متن‌باز",
+   "query": "EasyAppointments alternatives self hosted",
+   "sample": "https://opencals.com/blog/easy-appointments-alternatives",
+   "sample_read": "open",
+   "results": [
+    [
+     "badilhost.com",
+     "159fcc8d7fea9d4c"
+    ],
+    [
+     "github.com",
+     "2901ce8496d8b892"
+    ],
+    [
+     "github.com",
+     "2961cb23b52e18b7"
+    ],
+    [
+     "github.com",
+     "458cd437898eefa1"
+    ],
+    [
+     "github.com",
+     "8b52bb460505b14d"
+    ],
+    [
+     "github.com",
+     "d50f31f431eeeebc"
+    ],
+    [
+     "opencals.com",
+     "d84b77349ad2f286"
+    ],
+    [
+     "selfhostalternatives.com",
+     "5bb89067343c85c9"
+    ],
+    [
+     "selfhostalternatives.com",
+     "8e137ff48145a33a"
+    ],
+    [
+     "selfhostoffice.com",
+     "662b2a42dcc7c971"
+    ]
+   ]
+  },
+  {
+   "id": "Q28",
+   "market": "ابزار آنلاین",
+   "query": "محاسبه آنلاین هزینه حمل بار با کامیون",
+   "sample": "https://importdtc.com/shiping/",
+   "sample_read": "open",
+   "results": [
+    [
+     "andishemoaser.ir",
+     "3a2bc3088eac7891"
+    ],
+    [
+     "andishemoaser.ir",
+     "af49fbbef4c4bcd5"
+    ],
+    [
+     "andishemoaser.ir",
+     "d4c93d23d0ce1d48"
+    ],
+    [
+     "asroon.com",
+     "9f32827f77bea6a8"
+    ],
+    [
+     "importdtc.com",
+     "b86d19a5cc3be7ac"
+    ],
+    [
+     "iranfelez.net",
+     "79b877fbe152508a"
+    ],
+    [
+     "mahmoole.com",
+     "8587177bbc02104c"
+    ],
+    [
+     "poosheshsteel.com",
+     "af08103b4eed67be"
+    ],
+    [
+     "psptransports.com",
+     "8f7bf9d49ebac403"
+    ],
+    [
+     "ztrco.com",
+     "8a47de89fd8872c4"
+    ]
+   ]
+  },
+  {
+   "id": "Q29",
+   "market": "ابزار آنلاین",
+   "query": "نحوه محاسبه کرایه حمل بار با کامیون",
+   "sample": "https://afrandeh.com/blog/freight-cost-calculation",
+   "sample_read": "open",
+   "results": [
+    [
+     "afrandeh.com",
+     "8a5019c727dd8f34"
+    ],
+    [
+     "andishemoaser.ir",
+     "3a2bc3088eac7891"
+    ],
+    [
+     "andishemoaser.ir",
+     "af49fbbef4c4bcd5"
+    ],
+    [
+     "andishemoaser.ir",
+     "d4c93d23d0ce1d48"
+    ],
+    [
+     "barinoo.com",
+     "58cd3e508bb88177"
+    ],
+    [
+     "dariushbar.com",
+     "8b16813443c3dfab"
+    ],
+    [
+     "eghtesadgostar.com",
+     "bd5a4e598dcc86e8"
+    ],
+    [
+     "mashin3.com",
+     "6e21a6c3081429a3"
+    ],
+    [
+     "nabzgheymat.ir",
+     "48be888990e69f83"
+    ],
+    [
+     "poosheshsteel.com",
+     "af08103b4eed67be"
+    ]
+   ]
+  },
+  {
+   "id": "Q30",
+   "market": "ابزار آنلاین",
+   "query": "محاسبه آنلاین هزینه ارسال بسته پستی",
+   "sample": "https://panel.feresteh.ir/calculator",
+   "sample_read": "open",
+   "results": [
+    [
+     "105.1308.ir",
+     "fb2c9e96d8d2f2dc"
+    ],
+    [
+     "andishemoaser.ir",
+     "8baa649f352ca9a7"
+    ],
+    [
+     "heropost.ir",
+     "bbd3a9424b6b19d6"
+    ],
+    [
+     "heropost.ir",
+     "d2527b79ab198934"
+    ],
+    [
+     "nabzgheymat.ir",
+     "a97b9aac9305c2a8"
+    ],
+    [
+     "panel.feresteh.ir",
+     "46e9121951bff391"
+    ],
+    [
+     "pishkhan912.com",
+     "6d86d512b5fd8c28"
+    ],
+    [
+     "qi-post.com",
+     "904e7a1661fff5ea"
+    ],
+    [
+     "qi-post.com",
+     "f66155aa7b89922b"
+    ],
+    [
+     "starcourts.com",
+     "3f96385d6de074be"
+    ]
+   ]
+  },
+  {
+   "id": "Q31",
+   "market": "استخدام",
+   "query": "آگهی استخدام حسابدار دورکار",
+   "sample": "https://www.karsara.com/job/bvvpp8a/",
+   "sample_read": "open",
+   "results": [
+    [
+     "freshjobsahead.com",
+     "f41c7d8b8f090b3c"
+    ],
+    [
+     "jobvision.vibematchup.com",
+     "85bc6153f9086672"
+    ],
+    [
+     "karsara.com",
+     "0c2787a48a88f5c8"
+    ],
+    [
+     "t.me",
+     "4dc4111f96b8e364"
+    ],
+    [
+     "t.me",
+     "5f9d8b51c0f29c62"
+    ],
+    [
+     "t.me",
+     "e6b7875b83704730"
+    ],
+    [
+     "telegram.me",
+     "2c4dbd9e787162f0"
+    ],
+    [
+     "telegram.me",
+     "51e555d3ed7a7bb7"
+    ],
+    [
+     "telegram.me",
+     "88cf3f4b76fb14fe"
+    ],
+    [
+     "telegram.me",
+     "d6c8a4dc8cd91142"
+    ]
+   ]
+  },
+  {
+   "id": "Q32",
+   "market": "استخدام",
+   "query": "نمونه رزومه حسابدار",
+   "sample": "https://cvresume.ir/resume-examples/accountant",
+   "sample_read": "open",
+   "results": [
+    [
+     "alvandhesaban.com",
+     "c0f1d41d37ddac7e"
+    ],
+    [
+     "creativesoft.ir",
+     "b98e88006d9710fe"
+    ],
+    [
+     "cvresume.ir",
+     "28d78fe984b8c9b6"
+    ],
+    [
+     "cvresume.ir",
+     "5b41033474efe161"
+    ],
+    [
+     "cvresume.ir",
+     "97446cccbcff1758"
+    ],
+    [
+     "cvresume.ir",
+     "e6335c737c959465"
+    ],
+    [
+     "eddocu.com",
+     "26d9be127c059966"
+    ],
+    [
+     "t.me",
+     "09c250ede2c2ae68"
+    ],
+    [
+     "talafile.ir",
+     "471ef60db4b5ba4e"
+    ],
+    [
+     "weblogcity.ir",
+     "a6d4f9b9ecc7c5a9"
+    ]
+   ]
+  },
+  {
+   "id": "Q33",
+   "market": "استخدام",
+   "query": "سوالات مصاحبه استخدام حسابدار",
+   "sample": "https://www.tazminhesab.com/blog/28/%D8%B3%D9%88%D8%A7%D9%84%D8%A7%D8%AA-%D9%85%D8%B5%D8%A7%D8%AD%D8%A8%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%AD%D8%B3%D8%A7%D8%A8%D8%AF%D8%A7%D8%B1",
+   "sample_read": "open",
+   "results": [
+    [
+     "chalakhesab.ir",
+     "af44061cb046bb1b"
+    ],
+    [
+     "hesabbin.com",
+     "5b477a7d7eab235b"
+    ],
+    [
+     "jobvision.vibematchup.com",
+     "4602844b05d816e1"
+    ],
+    [
+     "maliaty.com",
+     "cc28693febd0eb03"
+    ],
+    [
+     "ostadhesab.com",
+     "1fec99f3306e2dd0"
+    ],
+    [
+     "payju.ir",
+     "aeb48f1c8507cc8d"
+    ],
+    [
+     "shahinhesab.com",
+     "37eb7f5666171302"
+    ],
+    [
+     "shahinhesab.com",
+     "cefb6fc8d343b35a"
+    ],
+    [
+     "t.me",
+     "9577bf5c657ee2aa"
+    ],
+    [
+     "tazminhesab.com",
+     "4074eaf5d49146bf"
+    ]
+   ]
+  },
+  {
+   "id": "Q34",
+   "market": "انجمن",
+   "query": "انجمن مشکل روشن نشدن لپ تاپ",
+   "sample": "https://www.irantk.ir/threads/%D8%AF%D9%84%D8%A7%DB%8C%D9%84-%D8%B1%D9%88%D8%B4%D9%86-%D9%86%D8%B4%D8%AF%D9%86-%D9%84%D9%BE-%D8%AA%D8%A7%D9%BE%D8%9F.128425/",
+   "sample_read": "snippet",
+   "results": [
+    [
+     "dlcdnet.asus.com",
+     "2f94b12e8e75ee60"
+    ],
+    [
+     "forum.majidonline.com",
+     "010d826f2ec2cd8d"
+    ],
+    [
+     "forum.yekpars.com",
+     "b5e2e3e38bbedd31"
+    ],
+    [
+     "irantk.ir",
+     "bcac66e6f273a7ca"
+    ],
+    [
+     "irantk.ir",
+     "bef2b4acf50c3e2d"
+    ],
+    [
+     "irantk.ir",
+     "c19bee75a98812b9"
+    ],
+    [
+     "irantk.ir",
+     "f6bb8e7def0e8d9b"
+    ],
+    [
+     "theisn.org",
+     "422c15b5dac81ce6"
+    ],
+    [
+     "youtube.com",
+     "9856a23d698108b7"
+    ],
+    [
+     "youtube.com",
+     "cc711035c96330b2"
+    ]
+   ]
+  },
+  {
+   "id": "Q35",
+   "market": "انجمن",
+   "query": "روشن نشدن لپ تاپ بعد از آپدیت بایوس انجمن",
+   "sample": "https://anzalweb.ir/%D8%A8%D8%A7%D9%84%D8%A7-%D9%86%DB%8C%D8%A7%D9%85%D8%AF%D9%86-%D9%84%D9%BE-%D8%AA%D8%A7%D9%BE-%DA%A9%D8%A7%D9%85%D9%BE%DB%8C%D9%88%D8%AA%D8%B1-%D8%A8%D8%A7%DB%8C%D9%88%D8%B3/",
+   "sample_read": "open",
+   "results": [
+    [
+     "anzalweb.ir",
+     "164ce0100f0318a3"
+    ],
+    [
+     "anzalweb.ir",
+     "84ff5cbaf2324f78"
+    ],
+    [
+     "asus-services.com",
+     "16fb2de8f9cbd8ea"
+    ],
+    [
+     "asus-services.com",
+     "861dedf05e2c7699"
+    ],
+    [
+     "asus-services.com",
+     "fda58bc8b3c755ba"
+    ],
+    [
+     "irantk.ir",
+     "655bd80555fefc75"
+    ],
+    [
+     "irantk.ir",
+     "c5a22281dfdecc9f"
+    ],
+    [
+     "overclockingheroes.com",
+     "8e03de6093c1a5a9"
+    ],
+    [
+     "overclockingheroes.com",
+     "ca26e817193a8d69"
+    ],
+    [
+     "youtube.com",
+     "64627ff0f9cb3021"
+    ]
+   ]
+  },
+  {
+   "id": "Q36",
+   "market": "انجمن",
+   "query": "علت روشن نشدن لپ تاپ بعد از تعویض رم",
+   "sample": "https://asus-services.com/blog/asus-laptop-wont-turn-on/",
+   "sample_read": "open",
+   "results": [
+    [
+     "aradcomputer.net",
+     "8268b64d66780201"
+    ],
+    [
+     "asus-services.com",
+     "861dedf05e2c7699"
+    ],
+    [
+     "asus-services.com",
+     "d1aca4f568fe52e6"
+    ],
+    [
+     "dgtamir724.com",
+     "6e379f79970a0201"
+    ],
+    [
+     "hamrahefarda.com",
+     "e6df61df03166ef3"
+    ],
+    [
+     "intotech.ir",
+     "0ca057fe126d5b41"
+    ],
+    [
+     "poul.academy",
+     "97d59d4f01c8e890"
+    ],
+    [
+     "sazgarfanavari.ir",
+     "0aa170412b412a46"
+    ],
+    [
+     "tamirsystem.com",
+     "f5fe709973fc301c"
+    ],
+    [
+     "tomfichtner.com",
+     "861104ca41f08db8"
+    ]
+   ]
+  },
+  {
+   "id": "Q37",
+   "market": "چندزبانه",
+   "query": "تور کویر ورزنه از اصفهان",
+   "sample": "https://www.banketour.com/tour/tor-rozh-koyr-orznh",
+   "sample_read": "open",
+   "results": [
+    [
+     "banketour.com",
+     "eef15e71ef7e54a2"
+    ],
+    [
+     "esfahantours.ir",
+     "027b6e4587554da2"
+    ],
+    [
+     "esfahantours.ir",
+     "29e1fd46de9f8e8d"
+    ],
+    [
+     "esfahantours.ir",
+     "661932b57be3c6d4"
+    ],
+    [
+     "esfahantours.ir",
+     "b3be51384cd69c43"
+    ],
+    [
+     "esfahantours.ir",
+     "d33b164702189bdd"
+    ],
+    [
+     "esfahantours.ir",
+     "e698c85b0d8892e0"
+    ],
+    [
+     "istanbulcaspiangroup.com",
+     "889f836dc7f7d49d"
+    ],
+    [
+     "lastsecond.ir",
+     "daafad90bae59aaa"
+    ],
+    [
+     "narvanecotour.com",
+     "ac71a49c36cd6698"
+    ]
+   ]
+  },
+  {
+   "id": "Q38",
+   "market": "چندزبانه",
+   "query": "Varzaneh desert tour from Isfahan",
+   "sample": "https://www.tappersia.com/tour/varzaneh-desert-tour/",
+   "sample_read": "open",
+   "results": [
+    [
+     "ardamadzadeh.ir",
+     "2c77cb0442a89a87"
+    ],
+    [
+     "enterpersia.com",
+     "22bc37ee320947bd"
+    ],
+    [
+     "heritagepersia.com",
+     "61d523bd9cf0c13d"
+    ],
+    [
+     "heritagepersia.com",
+     "7942ab309eaeafd1"
+    ],
+    [
+     "iranstravel.com",
+     "9af44febbba55f3d"
+    ],
+    [
+     "tappersia.com",
+     "23966ba0e5cee9d7"
+    ],
+    [
+     "tappersia.com",
+     "817b7a76ed5a86f1"
+    ],
+    [
+     "tappersia.com",
+     "9b4ef973a755cf09"
+    ],
+    [
+     "tappersia.com",
+     "b147dc76876624e8"
+    ],
+    [
+     "termehtravel.com",
+     "2aa78ab013c7a981"
+    ]
+   ]
+  },
+  {
+   "id": "Q39",
+   "market": "چندزبانه",
+   "query": "excursion désert Varzaneh depuis Ispahan",
+   "sample": "https://www.heritagepersia.com/day-tours/day-tour-varzaneh-desert/fr/",
+   "sample_read": "snippet",
+   "results": [
+    [
+     "civitatis.com",
+     "7979aa3a188e9714"
+    ],
+    [
+     "heritagepersia.com",
+     "61d523bd9cf0c13d"
+    ],
+    [
+     "heritagepersia.com",
+     "7942ab309eaeafd1"
+    ],
+    [
+     "heritagepersia.com",
+     "91b3201c6ff7799a"
+    ],
+    [
+     "heritagepersia.com",
+     "935e1db4ea182631"
+    ],
+    [
+     "iranstravel.com",
+     "9af44febbba55f3d"
+    ],
+    [
+     "persiantouring.com",
+     "f5def3ca95e22fa7"
+    ],
+    [
+     "tappersia.com",
+     "817b7a76ed5a86f1"
+    ],
+    [
+     "tappersia.com",
+     "9b4ef973a755cf09"
+    ],
+    [
+     "termehtravel.com",
+     "2aa78ab013c7a981"
+    ]
+   ]
+  },
+  {
+   "id": "Q40",
+   "market": "سلامت",
+   "query": "تفاوت عمل لیزیک و لازک",
+   "sample": "https://shafalink.com/fa/laser-eye-surgery-iran/",
+   "sample_read": "open",
+   "results": [
+    [
+     "aao.org",
+     "c9e20fb7836e15e8"
+    ],
+    [
+     "aftabsurgery.com",
+     "e496dddf479f4bb6"
+    ],
+    [
+     "doctornejat.com",
+     "0ddbba4126a2518f"
+    ],
+    [
+     "dr.drmirghorbani.com",
+     "e14b83103ea19faf"
+    ],
+    [
+     "drzarrinbakhsh.com",
+     "6be0dc9c5ece667b"
+    ],
+    [
+     "medlineplus.gov",
+     "a824dd45918beb5f"
+    ],
+    [
+     "noavaran-eye.com",
+     "5323bf2167358d6b"
+    ],
+    [
+     "rcophth.ac.uk",
+     "219d37a547559716"
+    ],
+    [
+     "ryban.ir",
+     "ed3763b57dced8aa"
+    ],
+    [
+     "shafalink.com",
+     "8ed81335bc053e0c"
+    ]
+   ]
+  },
+  {
+   "id": "Q41",
+   "market": "سلامت",
+   "query": "مراقبت بعد از عمل لازک",
+   "sample": "https://drhasanshahidi.com/%D8%B9%D9%85%D9%84-%D9%84%D8%A7%D8%B2%DA%A9/",
+   "sample_read": "open",
+   "results": [
+    [
+     "dralinili.ir",
+     "f200c20517bc26d9"
+    ],
+    [
+     "drhasanshahidi.com",
+     "fa15cdf733fa66c8"
+    ],
+    [
+     "drjoghtaee.com",
+     "4165adc0b2da8f16"
+    ],
+    [
+     "drjoghtaee.com",
+     "8c29f34a3f4ee26d"
+    ],
+    [
+     "drmasoodfarajzadeh.com",
+     "2489c25dc214532d"
+    ],
+    [
+     "drzarrinbakhsh.com",
+     "345b13e0209819aa"
+    ],
+    [
+     "kmtmed.com",
+     "b56365a8b7cfb632"
+    ],
+    [
+     "medlineplus.gov",
+     "3eeeb816fa702607"
+    ],
+    [
+     "midwiferypro.ir",
+     "0f16aca94895c676"
+    ],
+    [
+     "uclahealth.org",
+     "5bac6f8c2d8b14a0"
+    ]
+   ]
+  },
+  {
+   "id": "Q42",
+   "market": "سلامت",
+   "query": "هزینه عمل لیزیک چشم",
+   "sample": "https://dralinili.ir/lasik-cost/",
+   "sample_read": "open",
+   "results": [
+    [
+     "dralinili.ir",
+     "95b139eac9820516"
+    ],
+    [
+     "drbeigi.com",
+     "27788ae5faf5ea7e"
+    ],
+    [
+     "drvision.de",
+     "5102f2b6ac57f6d0"
+    ],
+    [
+     "iqwig.de",
+     "5bb874d261ed2da7"
+    ],
+    [
+     "mandana-ahmadi.ir",
+     "b507e51f043c3d1c"
+    ],
+    [
+     "noavaran-eye.com",
+     "22c0441a848e855a"
+    ],
+    [
+     "salemziba.com",
+     "cba9e897d7527da1"
+    ],
+    [
+     "tabeebo.com",
+     "2f68f0970e41e8ea"
+    ],
+    [
+     "treata-eye.com",
+     "074a573c27819a19"
+    ],
+    [
+     "treata-eye.com",
+     "cbe5284f2eb272c1"
+    ]
+   ]
+  },
+  {
+   "id": "Q43",
+   "market": "مستندات",
+   "query": "pandas read_csv documentation",
+   "sample": "https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html?highlight=csv",
+   "sample_read": "open",
+   "results": [
+    [
+     "github.com",
+     "597b5ba793c64308"
+    ],
+    [
+     "pandas.pydata.org",
+     "030e1a5ec9b287bb"
+    ],
+    [
+     "pandas.pydata.org",
+     "0b0672e683129689"
+    ],
+    [
+     "pandas.pydata.org",
+     "294f1c56c889bf36"
+    ],
+    [
+     "pandas.pydata.org",
+     "3daa1f756c7a5430"
+    ],
+    [
+     "pandas.pydata.org",
+     "4751274f46928fac"
+    ],
+    [
+     "pandas.pydata.org",
+     "6c5e584658945fb5"
+    ],
+    [
+     "pandas.pydata.org",
+     "8f8939570e5713f8"
+    ],
+    [
+     "pandas.pydata.org",
+     "ac4caf1214be1751"
+    ],
+    [
+     "pandas.pydata.org",
+     "ed300f5611b31493"
+    ]
+   ]
+  },
+  {
+   "id": "Q44",
+   "market": "مستندات",
+   "query": "pandas read_csv usecols example",
+   "sample": "https://www.statology.org/pandas-read_csv-usecols/",
+   "sample_read": "snippet",
+   "results": [
+    [
+     "datacamp.com",
+     "533b90f251d7ee0d"
+    ],
+    [
+     "datagy.io",
+     "7aeef3126fa78ac5"
+    ],
+    [
+     "github.com",
+     "581f5500882fd65c"
+    ],
+    [
+     "github.com",
+     "597b5ba793c64308"
+    ],
+    [
+     "marsja.se",
+     "086631cca39d920e"
+    ],
+    [
+     "pandas.pydata.org",
+     "3daa1f756c7a5430"
+    ],
+    [
+     "pandas.pydata.org",
+     "611852b806ee8f1a"
+    ],
+    [
+     "pandas.pydata.org",
+     "9a89d4e328621554"
+    ],
+    [
+     "pandas.pydata.org",
+     "b39ea90dfce45099"
+    ],
+    [
+     "statology.org",
+     "2d3bb0237727e46e"
+    ]
+   ]
+  },
+  {
+   "id": "Q45",
+   "market": "مستندات",
+   "query": "pandas read_excel documentation",
+   "sample": "https://pandas.pydata.org/pandas-docs/stable/generated/pandas.read_excel.html",
+   "sample_read": "snippet",
+   "results": [
+    [
+     "pandas.pydata.org",
+     "2a1ff3b03b2bab60"
+    ],
+    [
+     "pandas.pydata.org",
+     "42ce51b844b6d7c7"
+    ],
+    [
+     "pandas.pydata.org",
+     "5fdac15d557c79d1"
+    ],
+    [
+     "pandas.pydata.org",
+     "7d2d6011ddf68fc8"
+    ],
+    [
+     "pandas.pydata.org",
+     "856751b0d305c870"
+    ],
+    [
+     "pandas.pydata.org",
+     "9a89d4e328621554"
+    ],
+    [
+     "pandas.pydata.org",
+     "aee30ab10331e13d"
+    ],
+    [
+     "pandas.pydata.org",
+     "b1657883606d543f"
+    ],
+    [
+     "pandas.pydata.org",
+     "b1acd0225924aac0"
+    ],
+    [
+     "pandas.pydata.org",
+     "e79cae46b7f2739e"
+    ]
+   ]
+  },
+  {
+   "id": "Q46",
+   "market": "مقایسه محصول",
+   "query": "بهترین آسیاب قهوه دستی برای اسپرسو",
+   "sample": "https://ostova.coffee/fa/product/mhw-3bomber-blade-r3-manual-coffee-grinder/",
+   "sample_read": "open",
+   "results": [
+    [
+     "germanymode.com",
+     "1bd348002096e613"
+    ],
+    [
+     "ghahvehman.ir",
+     "82ac9c7760a9a25d"
+    ],
+    [
+     "ghavehyar.ir",
+     "cd5039773454ab39"
+    ],
+    [
+     "lekafka.ir",
+     "d41772d498c30a71"
+    ],
+    [
+     "nariix.com",
+     "578d458f5be6aea9"
+    ],
+    [
+     "ostova.coffee",
+     "662c4ff25cffa9fd"
+    ],
+    [
+     "persimart.com",
+     "ff30ea6b9203f403"
+    ],
+    [
+     "renik.shop",
+     "c23d3895b05cb19f"
+    ],
+    [
+     "zhivantrading.com",
+     "99db8330f0e6bdeb"
+    ],
+    [
+     "zhivantrading.com",
+     "d536bd05a028c68e"
+    ]
+   ]
+  },
+  {
+   "id": "Q47",
+   "market": "مقایسه محصول",
+   "query": "تفاوت آسیاب قهوه دستی و برقی",
+   "sample": "https://cafina.coffee/wiki/%D8%AA%D8%AC%D9%87%DB%8C%D8%B2%D8%A7%D8%AA/%D8%A2%D8%B3%DB%8C%D8%A7%D8%A8-%D8%AF%D8%B3%D8%AA%DB%8C-%DB%8C%D8%A7-%D8%A8%D8%B1%D9%82%DB%8C-%D9%82%D9%87%D9%88%D9%87%D8%9F/",
+   "sample_read": "open",
+   "results": [
+    [
+     "allen-service.ir",
+     "a7c3682a4288b4e1"
+    ],
+    [
+     "cafina.coffee",
+     "7dde896b8bbdd253"
+    ],
+    [
+     "cafina.coffee",
+     "d605e925a9620e63"
+    ],
+    [
+     "ghahvehaft.com",
+     "81f4f704c973f05f"
+    ],
+    [
+     "ghahvehman.ir",
+     "aa9bc85b5a0a594c"
+    ],
+    [
+     "ghavehyar.ir",
+     "cd5039773454ab39"
+    ],
+    [
+     "qikacoffee.com",
+     "c5c0368750c2d3b1"
+    ],
+    [
+     "renik.shop",
+     "c23d3895b05cb19f"
+    ],
+    [
+     "zhivantrading.com",
+     "1dd4ef6fe8e3ec1c"
+    ],
+    [
+     "zhoocoffee.com",
+     "ae09fb837b47fb6b"
+    ]
+   ]
+  },
+  {
+   "id": "Q48",
+   "market": "مقایسه محصول",
+   "query": "راهنمای تنظیم درجه آسیاب قهوه برای اسپرسو",
+   "sample": "https://xan.coffee/journal/the-coffee-grinder-size-for-each-brewing-method",
+   "sample_read": "open",
+   "results": [
+    [
+     "amircano.com",
+     "dacf2839570e0b65"
+    ],
+    [
+     "bernaco.ir",
+     "74576b27494be3d6"
+    ],
+    [
+     "bernaco.ir",
+     "f7b814cc449359b9"
+    ],
+    [
+     "bernaco.ir",
+     "f7b814cc449359b9"
+    ],
+    [
+     "dls.delonghigroup.com",
+     "91a2f7eff4afe666"
+    ],
+    [
+     "documents.philips.com",
+     "eaf9f4290b38ed58"
+    ],
+    [
+     "irancoffee.academy",
+     "6c63a1a637c8dd4e"
+    ],
+    [
+     "philipspersian.com",
+     "f3d7c617f3830c8c"
+    ],
+    [
+     "sorrisocoffee.ir",
+     "36910e2bcd50150a"
+    ],
+    [
+     "xan.coffee",
+     "ac84d5106ecb95bb"
+    ]
+   ]
+  }
+ ]
+}

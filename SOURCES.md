@@ -356,3 +356,14 @@ If these cannot be answered, classify the item `DISCOVERED`/`PARTIAL` and do not
 
 | GGL-IMAGE-WORKFLOW-20261104 | VERIFIED | OFFICIAL | Contextual HTML images and descriptive text | https://developers.google.com/search/docs/appearance/google-images | Google | Current page retrieved | 2026-11-04 | docs/media-seo.md#original-illustrated-workflow-and-recording-scripts-2026-11-04 | Use img/src, relevant descriptive alt/captions and adjacent explanatory text. | HIGH for scoped guidance | No guaranteed indexing/ranking, no override of intentional noindex; image count is not quality. |
 | OBS-TN-ILLUSTRATED-LIVE-20261104 | VERIFIED | MEASURED | Original UI-step illustration and truthful new-recording handoff | https://github.com/DashSaman/TehNet/blob/1367ed96473986e80cf02fecb3e137b99b97b65c/docs/evidence/2026-11-04/illustrated-routing/production-verification.json | TehNet;PR85/86 | 2026-11-04 | 2026-11-04 | docs/media-seo.md#original-illustrated-workflow-and-recording-scripts-2026-11-04 | One existing article/four actual browser-model captures; native49/renderer7/staging200, live200 and protected-state publication verified. | HIGH for bounded software/media behavior | Not WinBox or RouterOS execution;9 scripts not9 videos, real timing/approval null; full source review and customer/SEO/parity outcomes not established. |
+
+## 2026-12-22 · Cross-industry Persian guide
+
+[Detailed ledger by source, status, scope and synthesis](docs/research-20d/sources.md) · [Guide](docs/research-20d/README.md). Scoped review only. Existing topic review dates remain local.
+
+| ID | Evidence and scope | Status | Synthesis and limits |
+|---|---|---|---|
+| R20-PROVIDERS | OFFICIAL / STANDARD · Google, Microsoft, Yahoo, OpenAI, Anthropic, Perplexity, WordPress, WooCommerce and standards | VERIFIED | [Engine controls](docs/research-20d/engines.md), [AI](docs/research-20d/ai-evidence.md), [technical](docs/research-20d/technical.md). December guidance supersedes historical Google rollout and reporting wording. Eligibility cannot establish inclusion. |
+| R20-STUDIES | RESEARCH / PRACTITIONER · GEO papers, Pew, Ahrefs | PARTIAL | [Study design and limits](docs/research-20d/README.md) and [AI trials](docs/research-20d/ai-evidence.md). Published samples do not predict outcomes for a Persian site. |
+| R20-OBS | MEASURED · OBSERVED-WEB-SEARCH, second snapshot 2026-12-22, market/device unspecified | PARTIAL | [48 queries](docs/research-20d/markets.md), [hashed sample](docs/research-20d/sample.json), [paired cases](docs/research-20d/cases.md). No local ranks or volumes inferred. |
+| R20-EXPERIMENT | INFERENCE and proposed experiments | BACKLOG | [Daily controls](docs/research-20d/sprint.md) and [gaps](docs/research-20d/gaps.md). [Analysis](docs/research-20d/analysis.md) uses local files. No raw property exports are published. |
