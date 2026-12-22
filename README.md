@@ -14,6 +14,8 @@
 
 # START HERE
 
+**فارسی · ۲۲ دسامبر ۲۰۲۶** — [برنامه ۲۰ روزه برای انواع سایت‌ها](docs/research-20d/README.md) با [پژوهش ۱۶ بازار](docs/research-20d/markets.md)، [تجزیه‌وتحلیل خروجی سرچ کنسول](docs/research-20d/analysis.md) و [حدود شواهد](docs/research-20d/gaps.md).
+
 ## I want to audit a site
 
 Start with **[`SEO_AUDIT_SOP.md`](SEO_AUDIT_SOP.md)**.

@@ -3,6 +3,8 @@
 **Reviewed:** 2026-08-26  
 **Evidence policy:** provider-specific behavior must come from current first-party documentation wherever possible.
 
+> **Scoped update 2026-12-22.** The August rollout and impression-only wording below is historical. See [December guidance](research-20d/engines.md), [Google inclusion control](https://support.google.com/webmasters/answer/16908024) and [Search generative performance](https://support.google.com/webmasters/answer/16984139) for current scope. Google Search AI feature reporting excludes the standalone Gemini app.
+
 ## 1. First principle: AI visibility is not one system
 
 “AI SEO”, “GEO”, “AEO” and “LLMO” are umbrella labels. Different products may involve different stages:
