@@ -237,3 +237,7 @@ Added `docs/public-repository-evidence.md`, GH-PRIVACY-20261031 source synthesis
 ## 2026-12-22 — Bounded product-release evidence handoff (docs branch)
 
 Completed the [software/release identity check](docs/2026-12-22-product-release-identity.fa.md) at a96c7467ded8 and recorded three source rows. When a similar public repository tag conflicts with a product-page version, the next task is to verify the exact entity and channel; hold both version lines unchanged unless evidence establishes the match. Do not replay a branch, amend an existing workstream, or treat synthetic checks as a site deployment.
+
+## 2026-12-26 — Cross-path gateway recovery gate (docs branch)
+
+Extended [native evidence gates](docs/dot-seo-evidence-gates.md#cross-path-gateway-incident-and-release-recovery-gate) with a seven-layer P0 recovery checklist and two reviewed official source rows. Redacted observation separates status-only success, independent rendered failure, intermediary headers and actual contact delivery. No project-private identifiers, logs, customer data or metrics transferred; no live fix or recovery claim. Next: isolate the fault with authorized logs, repeat public delivery/discovery/application checks from approved routes, then inspect search-console recrawl evidence and resume scoped queued releases. Preserve prior source, production, security and rollback gates. Baseline 71% and outstanding validation backlog unchanged.
