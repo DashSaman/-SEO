@@ -90,3 +90,16 @@ Reviewed 2026-12-26. [Google's robots.txt specification](https://developers.goog
 | Public bodies and Google inspection succeed | Recheck actual sitemap read, previously affected URL samples, and customer-intake rendering before resuming the scoped queue; index and lead outcomes remain pending. |
 
 A successful indexing request is merely a request receipt, not proof of indexation. Never reconstruct or repeat a peer's accepted request just because a secondary extraction is stale. Use authorized first-party inspection after a reasonable interval and keep crawl, index, ranking and conversion outcomes distinct. For concurrent changes, confirm a unique new body marker and actual destination before retiring the overlapping queued proposal; do not infer form selection or delivery from a 200 response.
+
+### CDN allowlist mismatch: preserve the trust boundary
+
+Reviewed 2026-12-27 (Asia/Tehran). **FACT-OFFICIAL:** a CDN operator may publish a current address-range list, for example [ParsPack's published CDN IP list](https://parspack.com/cdnips.txt). It establishes the provider's published ranges at retrieval time, not the identity or authorization of an arbitrary address seen in traffic.
+
+**OBSERVED (redacted, bounded):** an authorized operator reported a host-specific Nginx deny decision and one discrepancy between its configured ranges and the provider list. A scoped correction was recorded, but ordinary public requests continued to return 403. A later source address could not be established as an authorized CDN egress. This is a partial diagnosis and a failed recovery gate, not a basis to broaden access.
+
+- Compare the current operator-published list against the actual authorized host policy using normalized network membership, not string counts. Record the source date, baseline and exact difference privately; compare affected virtual-host policy and logs separately from an unaffected site sharing infrastructure.
+- Do not infer trusted egress from a CDN error page, an IP's network registration, forward headers, or the fact that another site works. Correlate with authorized origin logs and request identifiers; escalate any out-of-list address to the provider.
+- An authorized, narrowly scoped correction requires backup, syntax validation, bounded deployment and rollback. Preserve other hosts and controls. Never add an unverified range, disable a deny rule, expose origin routes, or use alternate access to evade a denial.
+- A successful configuration test or reload is not a successful restoration. Re-run the public body, sitemap, robots, application and intake gates above; search outcomes remain pending.
+
+No private addresses, configuration, customer data or provider correspondence are included here. No site change was made by this documentation work.
