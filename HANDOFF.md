@@ -245,3 +245,7 @@ Extended [native evidence gates](docs/dot-seo-evidence-gates.md#cross-path-gatew
 ## 2026-12-26 — Forbidden-response decision gate (docs branch)
 
 Added the robots.txt versus page-level 4xx decision matrix to `docs/dot-seo-evidence-gates.md` and official source DOT-ROBOTS-GGL-20261226. Recovery requires separate public body and live Google fetch evidence; no robots disallow, index removal, cause, or ranking outcome inferred from a sampled public 403. Independently validate concurrent peer edits and accepted indexing receipts without reapplying them. Knowledge only; no production action or private incident details. Previous release hold and baseline unchanged.
+
+## 2026-12-27 — CDN trust-boundary recovery gate (docs branch)
+
+Added the [CDN allowlist evidence rule](docs/dot-seo-evidence-gates.md#cdn-allowlist-mismatch-preserve-the-trust-boundary) (f1f1a5129392) and source DOT-CDN-RANGE-20261227 (ce8017ec1282). An approved narrow correction recorded by the operator was insufficient for public recovery. No sensitive logs, addresses, settings or customer data transferred. Next: provider confirmation of out-of-list egress, authorized diagnosis and independently verified public recovery before resuming the release queue. No origin change, security bypass, publication, or search-outcome claim here. Baseline 71% and previous validation gates unchanged.
