@@ -76,3 +76,17 @@ Use the following ordered gate. This is a conservative operational procedure, no
 | Intake delivery | Verify navigation and field selection without production submission. Separately use a labeled, authorized staging test and verify the actual receipt or recording if delivery assurance is required. | Mark inquiry delivery and leads unverified; a displayed form is not a delivered request. |
 
 Operational reporting: record affected paths and distinct evidence layers privately; alert once for materially new impact or verified recovery. Timeouts without target status, stale extracts and unavailable logs remain unknown, not invented successes or failures. Require a consistent, corroborated recovery window before resuming the queued release. Search and conversion impact remains PENDING until measured; no production action or rollback was performed for this knowledge-only work unit.
+
+### Forbidden responses: distinguish robots rules from page retrieval
+
+Reviewed 2026-12-26. [Google's robots.txt specification](https://developers.google.com/crawling/docs/robots-txt/robots-txt-spec#handling-of-errors-and-http-status-codes) treats 4xx responses other than 429 as absence of a usable robots file, not a site-wide Disallow. [Google's HTTP status documentation](https://developers.google.com/crawling/docs/troubleshooting/http-status-codes) separately states that Google does not use content received with page-level 4xx responses, and previously indexed URLs can be removed over time. Do not equate these two outcomes.
+
+| Observation | Evidence-based disposition |
+| --- | --- |
+| robots.txt 403, page retrieval unknown | Repair discovery availability; never assert robots disallow or page-level Googlebot denial. |
+| Page 403 from public client, Google fetch unknown | Critical sampled user-delivery failure; obtain authorized exact-URL Google live-test evidence when possible. |
+| Page 403 from documented Google fetch | Confirmed retrieval barrier for that sample; prioritize verified origin/intermediary diagnosis, not title edits. |
+| Homepage 200, robots/sitemap or contact unavailable | Partial recovery only; preserve release hold on the affected host. |
+| Public bodies and Google inspection succeed | Recheck actual sitemap read, previously affected URL samples, and customer-intake rendering before resuming the scoped queue; index and lead outcomes remain pending. |
+
+A successful indexing request is merely a request receipt, not proof of indexation. Never reconstruct or repeat a peer's accepted request just because a secondary extraction is stale. Use authorized first-party inspection after a reasonable interval and keep crawl, index, ranking and conversion outcomes distinct. For concurrent changes, confirm a unique new body marker and actual destination before retiring the overlapping queued proposal; do not infer form selection or delivery from a 200 response.
