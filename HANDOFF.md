@@ -241,3 +241,7 @@ Completed the [software/release identity check](docs/2026-12-22-product-release-
 ## 2026-12-26 — Cross-path gateway recovery gate (docs branch)
 
 Extended [native evidence gates](docs/dot-seo-evidence-gates.md#cross-path-gateway-incident-and-release-recovery-gate) with a seven-layer P0 recovery checklist and two reviewed official source rows. Redacted observation separates status-only success, independent rendered failure, intermediary headers and actual contact delivery. No project-private identifiers, logs, customer data or metrics transferred; no live fix or recovery claim. Next: isolate the fault with authorized logs, repeat public delivery/discovery/application checks from approved routes, then inspect search-console recrawl evidence and resume scoped queued releases. Preserve prior source, production, security and rollback gates. Baseline 71% and outstanding validation backlog unchanged.
+
+## 2026-12-26 — Forbidden-response decision gate (docs branch)
+
+Added the robots.txt versus page-level 4xx decision matrix to `docs/dot-seo-evidence-gates.md` and official source DOT-ROBOTS-GGL-20261226. Recovery requires separate public body and live Google fetch evidence; no robots disallow, index removal, cause, or ranking outcome inferred from a sampled public 403. Independently validate concurrent peer edits and accepted indexing receipts without reapplying them. Knowledge only; no production action or private incident details. Previous release hold and baseline unchanged.
