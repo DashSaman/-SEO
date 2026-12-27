@@ -103,3 +103,15 @@ Reviewed 2026-12-27 (Asia/Tehran). **FACT-OFFICIAL:** a CDN operator may publish
 - A successful configuration test or reload is not a successful restoration. Re-run the public body, sitemap, robots, application and intake gates above; search outcomes remain pending.
 
 No private addresses, configuration, customer data or provider correspondence are included here. No site change was made by this documentation work.
+
+## Archive reachability beyond the sitemap
+
+A complete sitemap HTTP check can still overlook paginated navigation. A separate public archive examination found a healthy collection with ordinary anchor links reaching every archive page and every post listed in the associated post sitemap. No indexing conclusion follows from this observation.
+
+1. Extract the actual child-sitemap URL set; distinguish content entries from archive, filter and utility routes. Start at the canonical public archive, not guessed page numbers. Traverse real same-site anchor links with a bounded, low-rate queue; record status, final URL, distinct canonical and robots directives per page.
+2. Verify each sequential forward link and reachable last page, plus back-navigation to the first page where present. Directly testing enumerated URLs alone does not establish that the collection is discoverable. Test URL normalization without collapsing different pagination pages into the same canonical.
+3. Compare the union of content links discovered across the archive to the exact post-sitemap set. Record unique covered, missing, duplicate and unexpected items separately. Do not equate missing from one archive with a globally orphaned URL: check other stable discovery paths before proposing a correction.
+4. Google's [pagination guidance](https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading) recommends sequential crawlable links and distinct canonical URLs for pagination; ordinary collection pages can be valid discovery routes even when they are not listed in a content sitemap. Do not add all pagination or filter URLs to a sitemap merely to inflate coverage. Do not change index directives without scope-specific authorization.
+5. A healthy navigation graph, valid map, and successful public response establish public discoverability in the observed path, not Google's selected canonical, fetched status, indexed count, or rankings. Verify those independently in Search Console. Preserve known intentional exclusions and avoid unnecessary repeat crawling.
+
+Evidence: ordinary GET, parsed anchors, distinct canonical and a set comparison validated the complete archive path; no site-specific metrics, URLs, credentials or production changes included. Recheck only after relevant release, sitemap delta, or new crawl evidence.
