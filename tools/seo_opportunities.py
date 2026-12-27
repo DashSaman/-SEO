@@ -83,6 +83,8 @@ def analyze(path, minimum=30, low=4, high=20, brand=None):
     pattern = re.compile(brand, re.I) if brand else None
     reader, columns, width = read_table(Path(path))
     groups = {name: [] for name in ('opportunities', 'weak', 'other', 'brand')}
+    dimensions = sorted(columns.keys() - {'clicks', 'impressions', 'position'})
+    seen_dimensions = set()
     for row in reader:
         if not row:
             continue
@@ -98,6 +100,11 @@ def analyze(path, minimum=30, low=4, high=20, brand=None):
                 raise ValueError('Invalid metrics')
         except ValueError:
             raise ValueError(f'Check metrics or column count at line {reader.line_num}') from None
+        # One row per exact supported dimension tuple; do not aggregate or normalize keys.
+        dimension_tuple = tuple(item[key] for key in dimensions)
+        if dimension_tuple in seen_dimensions:
+            raise ValueError(f'Duplicate dimension tuple at line {reader.line_num}')
+        seen_dimensions.add(dimension_tuple)
         item.update(clicks=clicks, impressions=impressions, position=pos,
                     ctr_pct=round(100 * clicks / impressions, 3))
         if pattern and pattern.search(query):
@@ -111,7 +118,7 @@ def analyze(path, minimum=30, low=4, high=20, brand=None):
         groups[key].append(item)
     for value in groups.values():
         value.sort(key=lambda i: (-i['impressions'], i['position'], i['query']))
-    return {'dimensions': sorted(columns.keys() - {'clicks', 'impressions', 'position'}),
+    return {'dimensions': dimensions,
             'brand_filter': bool(pattern), 'min_impressions': minimum, 'position_range': [low, high],
             'counts': {k: len(v) for k, v in groups.items()}, **groups}
 
