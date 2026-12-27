@@ -249,3 +249,7 @@ Added the robots.txt versus page-level 4xx decision matrix to `docs/dot-seo-evid
 ## 2026-12-27 — CDN trust-boundary recovery gate (docs branch)
 
 Added the [CDN allowlist evidence rule](docs/dot-seo-evidence-gates.md#cdn-allowlist-mismatch-preserve-the-trust-boundary) (f1f1a5129392) and source DOT-CDN-RANGE-20261227 (ce8017ec1282). An approved narrow correction recorded by the operator was insufficient for public recovery. No sensitive logs, addresses, settings or customer data transferred. Next: provider confirmation of out-of-list egress, authorized diagnosis and independently verified public recovery before resuming the release queue. No origin change, security bypass, publication, or search-outcome claim here. Baseline 71% and previous validation gates unchanged.
+
+## 2026-12-27 — Archive discovery evidence gate (docs branch)
+
+Added the [archive reachability gate](docs/dot-seo-evidence-gates.md#archive-reachability-beyond-the-sitemap) (badfc19b7915) with source DOT-PAGINATION-GGL-20261227 (d1005de70592). A public collection's real anchor graph and content-set comparison were verified separately from direct URL availability, confirming coverage for that observed archive without claiming Google indexation. Keep intentional exclusions and distinct pagination canonicals. No site-specific data transferred, no deployment, no change to the prior release hold or baseline.
