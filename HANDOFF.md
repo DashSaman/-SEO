@@ -1,3 +1,7 @@
+## REVIEW BRANCH — 2026-12-27 · Offline Search Console row-key integrity
+
+Branch `fix/seo-opportunity-duplicate-keys-2026-12-27`, based on aa73ba1883b46d84fe05d6ed595f9de6095eca45; isolated from existing documentation, main and site production. Red: two deliberately duplicated dimension-key cases incorrectly accepted by original tool. Green: all 13 tests in the fetched targeted test module passed locally with the correction (11 prior/preservation cases, two previously failing). Code/test commits eb5cfccfa095b64369b0e0ccd48455bc1ee635e2 and 6c1cf93b036280e9b4ab9e37fd2419d6b8ecb901. Usage and source ledger updated; synthetic data only. No full-repository CI or publication to websites confirmed. Review the diff, run repository-wide CI as available, then consider merge separately; do not merge automatically. Baseline 71% remains unchanged. Rollback: retain main aa73ba1883b46d84fe05d6ed595f9de6095eca45 or revert the bounded branch changes before any merge. No measured Google rankings, clicks, leads or visibility change.
+
 ## CURRENT — 2026-12-22 · Cross-industry search research and measurement
 
 [Persian guide](docs/research-20d/README.md) · [Source index](docs/research-20d/sources.md) · [Unmeasured outcomes](docs/research-20d/gaps.md).
