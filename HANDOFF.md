@@ -241,3 +241,7 @@ Avoid parallel writes to `SOURCES.md`, `PROGRESS.md` or `HANDOFF.md`. Always re-
 ## 2026-10-31 — Scoped publication hygiene workstream
 
 Added `docs/public-repository-evidence.md`, GH-PRIVACY-20261031 source synthesis, tracked-file publication guard/policy/tests and static dashboard navigation. Existing research workstreams remain active/queued as recorded above. Baseline remains71%; no recalculated global completion or ranking/AI-visibility gain is claimed. No private site data, metrics or operational IPs were transferred. Current-tree guard/test verification is separate from history/remote PR-cache purge. Next: review this branch, then continue prior open-source/SERP workstreams without overwriting their ownership.
+
+## 2026-12-27 — Opportunity analyzer CI coverage
+
+PR32 head `241dd117` was verified on Linux from four exact source/test Git blobs: the complete discovered suite ran 25 tests, 24 passed and one Windows-only case skipped, zero failures. The previous public guard workflow passed but omitted the analyzer tests. Commit `7e140339` adds only the existing analyzer test module to the existing CI job, preserving the privacy tests, tracked-file scan, pinned checkout and read-only job permissions. New-head CI is pending; verify its specific job steps before review. No automatic merge, production change, measured traffic gain or baseline percentage change.
