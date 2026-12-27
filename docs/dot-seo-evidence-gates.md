@@ -104,6 +104,17 @@ Reviewed 2026-12-27 (Asia/Tehran). **FACT-OFFICIAL:** a CDN operator may publish
 
 No private addresses, configuration, customer data or provider correspondence are included here. No site change was made by this documentation work.
 
+## Item-specific inquiry links: verify selection, not only arrival
+
+Observed a quote-only catalog where a card advertised an inquiry for a particular product but its deep link only expanded a generic inquiry list. The public script's hash handler set the list open; it did not select that product. A fresh empty browsing state therefore reached a zero-item list. The item's HTTP response and target element were both valid, so neither a 404 check nor a generic form check detects this semantic failure.
+
+- Capture the rendered card's label, URL, intended product identity and explicit add/selection control. In a fresh test session, follow the actual card link. Record the item count, identity and visible enabled state separately from URL, fragment and the appearance of the form. Do not send an inquiry in production.
+- If the link's intent is view-and-select, route it to the actual product selection step and label it accordingly. Do not silently add an item merely to make the count nonzero, and do not manufacture a customer request. If the intended behavior is direct add, require the user-facing action and correct SKU and quantity.
+- Check the empty list, one-item selection, removal back to zero, existing list preservation, mobile/desktop and no-JavaScript behavior. Ensure the unrelated form and order flow remain unchanged. Actual delivery is a separate authorized staging test.
+- The versioned public JavaScript asset and its hash establish the observed client behavior, not the current server-side source that generates the card. Do not deploy from a repository snapshot that cannot be matched to the active build. Acquire the authorized current source, make the smallest markup change, preserve rollback and prove the same behavior on an approved preview before any production change.
+
+This was a bounded public observation; project-specific paths, version identifiers and operational details remain in the project evidence. No live correction, submission or conversion outcome is claimed.
+
 ## Archive reachability beyond the sitemap
 
 A complete sitemap HTTP check can still overlook paginated navigation. A separate public archive examination found a healthy collection with ordinary anchor links reaching every archive page and every post listed in the associated post sitemap. No indexing conclusion follows from this observation.
