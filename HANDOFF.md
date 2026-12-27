@@ -253,3 +253,7 @@ Added the [CDN allowlist evidence rule](docs/dot-seo-evidence-gates.md#cdn-allow
 ## 2026-12-27 — Archive discovery evidence gate (docs branch)
 
 Added the [archive reachability gate](docs/dot-seo-evidence-gates.md#archive-reachability-beyond-the-sitemap) (badfc19b7915) with source DOT-PAGINATION-GGL-20261227 (d1005de70592). A public collection's real anchor graph and content-set comparison were verified separately from direct URL availability, confirming coverage for that observed archive without claiming Google indexation. Keep intentional exclusions and distinct pagination canonicals. No site-specific data transferred, no deployment, no change to the prior release hold or baseline.
+
+## 2026-12-27 — Commercial inquiry state evidence gate (docs branch)
+
+Added the [item-selection versus fragment-arrival rule](docs/dot-seo-evidence-gates.md#item-specific-inquiry-links-verify-selection-not-only-arrival) (ffe011675874). An observed public hash handler expanded the quote list but did not select the clicked product; a matching current server-side source was not available. Preserve item identity, explicit selection and existing list state; do not infer a delivered inquiry or manufacture an item selection. This is measured client-path evidence, not a production correction or result. No private identifiers, user data or operational source copied. Existing release hold and baseline unchanged.
