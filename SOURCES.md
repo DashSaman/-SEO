@@ -367,3 +367,10 @@ If these cannot be answered, classify the item `DISCOVERED`/`PARTIAL` and do not
 | R20-STUDIES | RESEARCH / PRACTITIONER · GEO papers, Pew, Ahrefs | PARTIAL | [Study design and limits](docs/research-20d/README.md) and [AI trials](docs/research-20d/ai-evidence.md). Published samples do not predict outcomes for a Persian site. |
 | R20-OBS | MEASURED · OBSERVED-WEB-SEARCH, second snapshot 2026-12-22, market/device unspecified | PARTIAL | [48 queries](docs/research-20d/markets.md), [hashed sample](docs/research-20d/sample.json), [paired cases](docs/research-20d/cases.md). No local ranks or volumes inferred. |
 | R20-EXPERIMENT | INFERENCE and proposed experiments | BACKLOG | [Daily controls](docs/research-20d/sprint.md) and [gaps](docs/research-20d/gaps.md). [Analysis](docs/research-20d/analysis.md) uses local files. No raw property exports are published. |
+
+## 2026-12-27 · Search Console input key validation
+
+| ID | Evidence and scope | Status | Synthesis and limits |
+|---|---|---|---|
+| DOT-GSC-KEYS-20261227 | OFFICIAL · [Google Search Analytics API](https://developers.google.com/webmaster-tools/v1/searchanalytics/query), updated 2026-12-09; reviewed 2026-12-27 | VERIFIED | One result row per combination of requested grouping dimensions within a single query; API coverage remains bounded. [Offline analysis](docs/research-20d/analysis.md#کنترل-ردیفهای-تکراری-بازبینی-۲۰۲۶-۱۲-۲۷) applies only to recognized dimensions. |
+| DOT-GSC-KEY-TEST-20261227 | MEASURED · synthetic fixtures only, 2026-12-27, [tests](tests/test_seo_opportunities.py) | VERIFIED | Two duplicate cases failed as expected before fix; all 13 targeted tests passed after. No property data, full-repository CI, traffic or rank claim. |
