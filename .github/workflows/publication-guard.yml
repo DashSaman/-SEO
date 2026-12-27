@@ -10,4 +10,5 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 -m unittest discover -s tests -p test_publication_guard.py -v
+      - run: python3 -m unittest discover -s tests -p test_seo_opportunities.py -v
       - run: python3 tools/publication_guard.py

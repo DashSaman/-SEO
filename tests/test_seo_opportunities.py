@@ -77,6 +77,22 @@ class OpportunitiesTests(unittest.TestCase):
         self.assertEqual([r['page'] for r in out['opportunities']], ['/a', '/b'])
         self.assertEqual(out['opportunities'][0]['position'], 4.5)
 
+    def test_duplicate_dimension_tuple_rejected(self):
+        with self.assertRaisesRegex(ValueError, 'Duplicate dimension tuple at line 3'):
+            self.analyze(HEADER + 'a,0,40,0%,5\na,0,40,0%,5\n')
+
+    def test_conflicting_metrics_same_tuple_rejected(self):
+        with self.assertRaisesRegex(ValueError, 'Duplicate dimension tuple at line 3'):
+            self.analyze(HEADER + 'a,0,40,0%,5\na,1,50,2%,6\n')
+
+    def test_distinct_exact_dimensions_preserved(self):
+        out = self.analyze('query,page,date,clicks,impressions,position\n'
+                           'a,/a,2026-01-01,0,40,5\n'
+                           'a,/a,2026-01-02,0,40,5\n'
+                           'a,/b,2026-01-01,0,40,5\n'
+                           'A,/a,2026-01-01,0,40,5\n')
+        self.assertEqual(out['counts']['opportunities'], 4)
+
     def test_private_summary(self):
         self.analyze(HEADER + '"private, example",0,30,0%,4\n')
         raw = subprocess.check_output([sys.executable, seo.__file__, self.file, '--counts-only'])

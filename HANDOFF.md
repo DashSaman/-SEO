@@ -1,3 +1,7 @@
+## REVIEW BRANCH — 2026-12-27 · Offline Search Console row-key integrity
+
+Branch `fix/seo-opportunity-duplicate-keys-2026-12-27`, based on aa73ba1883b46d84fe05d6ed595f9de6095eca45; isolated from existing documentation, main and site production. Red: two deliberately duplicated dimension-key cases incorrectly accepted by original tool. Green: all 13 tests in the fetched targeted test module passed locally with the correction (11 prior/preservation cases, two previously failing). Code/test commits eb5cfccfa095b64369b0e0ccd48455bc1ee635e2 and 6c1cf93b036280e9b4ab9e37fd2419d6b8ecb901. Usage and source ledger updated; synthetic data only. No full-repository CI or publication to websites confirmed. Review the diff, run repository-wide CI as available, then consider merge separately; do not merge automatically. Baseline 71% remains unchanged. Rollback: retain main aa73ba1883b46d84fe05d6ed595f9de6095eca45 or revert the bounded branch changes before any merge. No measured Google rankings, clicks, leads or visibility change.
+
 ## CURRENT — 2026-12-22 · Cross-industry search research and measurement
 
 [Persian guide](docs/research-20d/README.md) · [Source index](docs/research-20d/sources.md) · [Unmeasured outcomes](docs/research-20d/gaps.md).
@@ -237,3 +241,7 @@ Avoid parallel writes to `SOURCES.md`, `PROGRESS.md` or `HANDOFF.md`. Always re-
 ## 2026-10-31 — Scoped publication hygiene workstream
 
 Added `docs/public-repository-evidence.md`, GH-PRIVACY-20261031 source synthesis, tracked-file publication guard/policy/tests and static dashboard navigation. Existing research workstreams remain active/queued as recorded above. Baseline remains71%; no recalculated global completion or ranking/AI-visibility gain is claimed. No private site data, metrics or operational IPs were transferred. Current-tree guard/test verification is separate from history/remote PR-cache purge. Next: review this branch, then continue prior open-source/SERP workstreams without overwriting their ownership.
+
+## 2026-12-27 — Opportunity analyzer CI coverage
+
+PR32 head `241dd117` was verified on Linux from four exact source/test Git blobs: the complete discovered suite ran 25 tests, 24 passed and one Windows-only case skipped, zero failures. The previous public guard workflow passed but omitted the analyzer tests. Commit `7e140339` adds only the existing analyzer test module to the existing CI job, preserving the privacy tests, tracked-file scan, pinned checkout and read-only job permissions. New-head CI is pending; verify its specific job steps before review. No automatic merge, production change, measured traffic gain or baseline percentage change.
