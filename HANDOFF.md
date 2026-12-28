@@ -1,3 +1,7 @@
+## CURRENT — 2026-12-28 paired source attribution and lead evidence
+
+[Native evidence gates](docs/dot-seo-evidence-gates.md#preserve-intent-and-immediate-page-attribution-as-separate-values) now require paired link/source allowlist validation, unchanged intent and negative controls; 24 offline fixture checks pass, real browser fixture and release remain unverified. Keep immediate on-site path, GA4 scopes, data-layer events, actual form receipt and qualified customer outcomes separate. Sources are official GA4 and CF7 documentation. No production modification, test submission, analytics ingestion or lead recovery claimed; preserve existing release/security and consent gates.
+
 ## CURRENT — 2026-12-28 exact-source rollback and historical index exclusion reconciliation
 
 [Native evidence gates](docs/dot-seo-evidence-gates.md) now distinguish an authenticated current source from a same-timestamp WordPress revision that omitted three required responsive style blocks; source equality and verified restore are mandatory before release. A separate bounded historical noindex census demonstrates the need to intersect current canonical sitemap membership with current HTTP/meta/header state and preserve intentional exclusions. Official WordPress and Google sources are recorded. No production modification, rollback, indexing request, rank or lead outcome claimed. Project-specific records are private; all existing release/security gates remain.
