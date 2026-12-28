@@ -15,7 +15,7 @@ Community inspiration: [SEO audit skill at pinned revision](https://github.com/A
 
 1. Pick one page goal. Match the action label to cost, demo, support, or consultation. Confirm the destination opens on mobile and desktop, with no unexpected new request.
 2. Measure click intent, verified form submission, qualified lead and sales separately. Do not create a real lead during production QA. Run a submission only against an approved test recipient or staging environment.
-3. Use the same-sized baseline and comparison window. If either measurement is unavailable, mark it unknown. Roll back via the saved page revision; do not fix a failed link by changing a shared form or plugin without approval.
+3. Use the same-sized baseline and comparison window. If either measurement is unavailable, mark it unknown. Roll back from an exact, verified active-source snapshot (or a revision whose required fields are proven equivalent); do not fix a failed link by changing a shared form or plugin without approval.
 
 Community inspiration: [CRO skill at pinned revision](https://github.com/coreyhaines31/marketingskills/blob/68882ca594fc09dccb6385118df4b06ded66a26e/skills/cro/SKILL.md).
 
@@ -126,3 +126,19 @@ A complete sitemap HTTP check can still overlook paginated navigation. A separat
 5. A healthy navigation graph, valid map, and successful public response establish public discoverability in the observed path, not Google's selected canonical, fetched status, indexed count, or rankings. Verify those independently in Search Console. Preserve known intentional exclusions and avoid unnecessary repeat crawling.
 
 Evidence: ordinary GET, parsed anchors, distinct canonical and a set comparison validated the complete archive path; no site-specific metrics, URLs, credentials or production changes included. Recheck only after relevant release, sitemap delta, or new crawl evidence.
+
+## WordPress revision fidelity: verify the active source before rollback
+
+Reviewed 2026-12-28 (Asia/Tehran). [WordPress Page Revisions REST reference](https://developer.wordpress.org/rest-api/reference/page-revisions/) defines page revisions as separate records from the current page. It does not establish that a specific connector, page builder, revision or other stored representation can reconstruct every active field.
+
+**MEASURED (redacted):** a current authenticated page body and its latest revision, with the same modification timestamp, contained the same newly added editorial section but differed in three scoped responsive style blocks. The current body retained all three; the public HTML also retained them. Restoring the revision alone would not have been demonstrably equivalent. The cause of the revision representation difference is unknown; do not generalize it into a WordPress-core defect.
+
+- Capture the active native source, relevant builder/meta fields, modification identity, and a private exact restorable copy; compare source hashes and structure with the proposed rollback. A revision ID, matching timestamp, and matching visible text are insufficient.
+- When a peer updates a page, invalidate the old full-body candidate. Rebase only the intended unique edit against the fresh source. Check exact inverse, link count/order, block boundaries, scripts/styles and peer additions. Reject stale, missing and multiple matches.
+- Validate actual rollback in an authorized preview/staging environment, including responsive style markers, mobile/desktop and both themes if supported. Read the resulting public HTML independently. Never replay a previous full snapshot over newer additions or rely on a revision that omitted required fields.
+
+No production change or rollback was performed for this knowledge work. The observed discrepancy does not prove a live rendering regression; actual release and commercial outcomes remain separate.
+
+## Reconcile a historical noindex report against current responses
+
+[Google's noindex documentation](https://developers.google.com/search/docs/crawling-indexing/block-indexing) distinguishes meta directives and HTTP headers from the last crawler observation. Before treating historical exclusions as current defects, collect exact listed URLs and last-crawl date; compare with the current canonical XML sitemap set. Use bounded ordinary GETs, record final response, HTTP status, applicable robots meta and X-Robots-Tag, and declared canonical. Classify live indexable candidates, deliberate exclusions, redirects, legacy errors and actual current blocks separately. A measured complete sample found that all current sitemap members in the historical noindex group were live 200 without noindex, while off-map utilities still deliberately excluded crawling/indexation; other legacy routes required separate treatment. This evidence establishes current public directive state only, not Google fetch or index membership. Use a scoped authorized URL Inspection and, if appropriate, the owner's specific recrawl approval; do not request indexing of account/cart/utility routes or automatically validate all historical exclusions. [Google recrawl guidance](https://developers.google.com/search/docs/crawling-indexing/ask-google-to-recrawl) explains that submitting a request does not guarantee inclusion.
