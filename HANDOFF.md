@@ -1,3 +1,7 @@
+## CURRENT — 2026-12-28 rendered primary heading gate
+
+[Native evidence gates](docs/dot-seo-evidence-gates.md#verify-the-visible-main-heading-not-only-its-html-count) now distinguish a single markup H1 from a zero-size title hidden by an ancestor. Require computed visibility, mobile/desktop and both themes, positive and negative controls; read-only selector matching is not a render test. Official Google title-link source added. Project-specific evidence and scoped candidate remain private; no publication, rank loss or indexing claim. Existing release/security gates remain.
+
 ## CURRENT — 2026-12-28 paired source attribution and lead evidence
 
 [Native evidence gates](docs/dot-seo-evidence-gates.md#preserve-intent-and-immediate-page-attribution-as-separate-values) now require paired link/source allowlist validation, unchanged intent and negative controls; 24 offline fixture checks pass, real browser fixture and release remain unverified. Keep immediate on-site path, GA4 scopes, data-layer events, actual form receipt and qualified customer outcomes separate. Sources are official GA4 and CF7 documentation. No production modification, test submission, analytics ingestion or lead recovery claimed; preserve existing release/security and consent gates.
