@@ -1,3 +1,7 @@
+## CURRENT — 2026-12-28 exact-source rollback and historical index exclusion reconciliation
+
+[Native evidence gates](docs/dot-seo-evidence-gates.md) now distinguish an authenticated current source from a same-timestamp WordPress revision that omitted three required responsive style blocks; source equality and verified restore are mandatory before release. A separate bounded historical noindex census demonstrates the need to intersect current canonical sitemap membership with current HTTP/meta/header state and preserve intentional exclusions. Official WordPress and Google sources are recorded. No production modification, rollback, indexing request, rank or lead outcome claimed. Project-specific records are private; all existing release/security gates remain.
+
 ## CURRENT — 2026-12-05 read-only tooling intake and portable evidence gates
 
 See [tooling intake](docs/github-seo-tooling-intake-2026-12-05.md), [native evidence gates](docs/dot-seo-evidence-gates.md), and [portable lessons](docs/portable-seo-lessons-2026-12-05.md). Existing source ledger, baseline percentage, and production/security gates are unchanged. No live publication, ranking, lead, or recovery claim. Next: verify URL availability, preserve project-private evidence, and test the commercial paths after site access is stable.
